@@ -1,0 +1,1 @@
+Наши вакансии на [Моем круге](https://moikrug.ru/vacancies?utf8=✓&q=ivelum&location=&city_id=&type=all)
