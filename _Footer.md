@@ -1,1 +1,1 @@
-Наши вакансии на [Моем Круге](https://moikrug.ru/vacancies?q=ivelum)
+Наши вакансии на [Моем Круге](https://moikrug.ru/vacancies?q=ivelum&type=all)
