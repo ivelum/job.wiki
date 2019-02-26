@@ -18,6 +18,7 @@ ivelum - это софтверная компания. Мы специализи
   * Санкт-Петербург
   * Тюмень
   * Улан-Удэ
+  * Хабаровск
 
 А еще у нас есть [Instagram](https://www.instagram.com/ivelum_development/).
 
