@@ -1,5 +1,5 @@
 ## TOC
-* [About Us](https://github.com/ivelum/job/wiki/English-%28WIP%29/_edit#about-us)
+* [About Us](https://github.com/ivelum/job/wiki/English-(WIP)#about-us)
 * [Working Here](https://github.com/ivelum/job/wiki/English-%28WIP%29/_edit#about-us)
 * [Annual Meetup](https://github.com/ivelum/job/wiki/English-%28WIP%29/_edit#about-us)
 * [Hiring Process](https://github.com/ivelum/job/wiki/English-%28WIP%29/_edit#about-us)
