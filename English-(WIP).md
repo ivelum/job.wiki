@@ -3,7 +3,7 @@
 * [Working Here]
 * [Annual Meetup]
 * [Hiring Process](https://github.com/ivelum/job/wiki/English-(WIP)#how-the-hiring-process-works)
-
+* [Minimal Bureaucracy™]
 
 ## About Us
 
@@ -89,3 +89,17 @@ For your first task we try to find something that is:
 *    relatively non-urgent. It takes time to get acquainted with a new project, and that's normal. We will try to make sure that you have enough time to get into all the details;
 *    new to you. The trial period is just for us to try to work with each other and try to understand how comfortable we'll be working together. For us, regardless of our position and the nature of our work, a key characteristic is a person's ability to adapt to new situations and learn new things for themselves. We will try to make sure that the first assignment gives you this opportunity.
 
+## Minimal Bureaucracy™ 
+_MD: Minimum, or minimal?_
+You might be wondering what "minimal bureaucracy" actually means in practice.
+
+### Reports on Fridays
+
+Our Minimal Bureaucracy™ works as follows: Once a week, on Friday, you need to write a short report about what you did the past week. These reports are written by all of our employees (yes, even our managers) and are automatically published in a Slack on public channels. The reports help us track project progress and keep our colleagues informed.
+
+Reports are written free form, in English (since our main customers are from the USA). The main requirement is that the report is clear about what results have been achieved. For example:
+
+*    "worked on tests for Users registration" <- not good, we can't see the result. It is not clear whether this work is finished or not;
+*    "worked on tests for Users registration feature with tests, except Forgot Password form" <- fine, the result is visible.
+
+#### And what do I write if...
