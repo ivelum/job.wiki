@@ -72,7 +72,8 @@ Pictures from these meetups can be found on our Instagram.
 
 
 ### Offer and getting started
-1. After you've successfully completed all your interviews, we'll give you a job offer, and negotiate about salary and the conditions of your trial period. We'll also discuss the payment procedure that is most convenient for you. We try to meet your wishes, don't hesitate to express them.
+1. After you've successfully completed all your interviews, we'll give you a job offer, and negotiate about salary and the conditions of your trial period. For part-time workers, we'll try to work out the payment structure that's most convenient for you.
+We try to meet your wishes, don't hesitate to express them.
 
 2. The conditions are sent by e-mail, a copy of which will be sent to you and the our accounting department. HR or accounting will contact you about processing the documents. We ask that you send the original by mail.
 
