@@ -1,9 +1,9 @@
 ## TOC
 * [About Us](https://github.com/ivelum/job/wiki/English-(WIP)#about-us)
 * [Working Here]
-* [Annual Meetup]
+* [Annual Meetup](https://github.com/ivelum/job/wiki/English-(WIP)#annual-meetups)
 * [Hiring Process](https://github.com/ivelum/job/wiki/English-(WIP)#how-the-hiring-process-works)
-* [Minimal Bureaucracy™]
+* [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/English-(WIP)#minimal-bureaucracy)
 
 ## About Us
 
