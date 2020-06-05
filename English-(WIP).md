@@ -118,7 +118,7 @@ If something comes up before you write the report, just write it as soon you can
 ***
 ProTip™: If you've just joined our team, please take a look at the reports we're writing. It'll help you figure out who's doing what for us.
 
-#### Feedback
+## Feedback
 
 ### Format and frequency
 
@@ -143,8 +143,9 @@ In our experience, most of the recommendations that we make as a result of feedb
 3. ability to build good and relevant abstractions, A.K.A. design. The most significant parts are the quality of the code and the quality of the whole system;
 4. usability. This is not about beautiful pictures or a cute display.It's about any interface that the user interacts with, and about user convenience in the widest sense. An API is also the interface,  as is the command line. Even function signatures are  interfaces. And, of course, the visual interface is also the interface;
 
-5. testing its operation and rolling it out into the production without any downtime or other trouble for users. This includes an understanding of manual testing, automated testing, migrations, and so on;
-6. speed is the multiplier by which all of the above is multiplied.
+5. Testing code and pushing it to the production without any downtime or other trouble for users. This includes an understanding of manual testing, automated testing, migrations, and so on;
+
+6. Speed is the multiplier by which all of the above is multiplied.
 
 
 
