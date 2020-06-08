@@ -6,7 +6,11 @@
 * [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/English-(WIP)#minimal-bureaucracy)
 * [Feedback](https://github.com/ivelum/job/wiki/English-(WIP)#feedback)
 * [Organizational Structure](https://github.com/ivelum/job/wiki/English-(WIP)#Organizational-Structure)
-
+_Note to ED, skip the following:_
+- https://github.com/ivelum/job/wiki/На-%22ты%22-или-на-%22вы%22%3F
+- https://github.com/ivelum/job/wiki/Обучение-английскому
+- https://github.com/ivelum/job/wiki/Программа-ДМС-в-России
+- https://github.com/ivelum/job/wiki/Релокация-в-Литву
 
 ## About Us
 
