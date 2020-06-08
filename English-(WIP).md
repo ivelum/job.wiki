@@ -6,6 +6,8 @@
 * [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/English-(WIP)#minimal-bureaucracy)
 * [Feedback](https://github.com/ivelum/job/wiki/English-(WIP)#feedback)
 * [Organizational Structure](https://github.com/ivelum/job/wiki/English-(WIP)#Organizational-Structure)
+
+
 _Note to ED, skip the following:_
 - https://github.com/ivelum/job/wiki/На-%22ты%22-или-на-%22вы%22%3F
 - https://github.com/ivelum/job/wiki/Обучение-английскому
@@ -157,8 +159,7 @@ In our experience, most of the recommendations that we make as a result of feedb
 ## Organizational Structure
 
 ### Teams
-ivelum works in teams, each working on their own projects. We try to keep teams small as the communication cost and the complexity of management grows exponentially in large teams. Currently we have 
-teams, with between two and six developers in each one.
+ivelum works in teams, and each team usually focuses on one project (though many projects are related).    We try to keep teams small, as the cost of communication and the complexity of management both grow exponentially in large teams. Currently we have five teams, each with two to six developers.
 
 ### Changing Teams
 Sometimes it happens,  and we certainly try to take your wishes into account. If you would like to work on another team or project, please let Alexandra or Denis know.
@@ -166,7 +167,18 @@ Sometimes it happens,  and we certainly try to take your wishes into account. If
 
 ### Team lead
 
-### Deputy Teamlead
+Every team has a team lead, who combines the role of the developer with that of the project manager. The leads are chosen from our experienced developers, and they themselves write their own code. However, the lead's main concern not their personal productivity as a developer, but rather that their team is working productively as a whole. This includes:
+
+-**Architectural Supervision** and key technical decisions for a project. The lead is the chief architect of the project. However, this doesn't mean that the lead is the only one who makes decisions. On the contrary we support the autonomy and initiative of all developers. The lead's responsibility is that the team's technical decisions are in line with the project's overall conception, and that these decisions don't conflict with each other. The lead also ensures that the level of technical debt is under control, and the project's implementation has an acceptable level quality both internally and externally.
+
+
+- **Distribution of workload** in the team. To do this qualitatively, the team lead has to take many factors into account: current business priorities of the project, internal technical priorities, schedules, vacations and other non-working days, the relative complexity and specificity of tasks, personal abilities and wishes of each of the developers - all this affects how the work load is balanced.
+
+
+- ** Productivity** of the whole team. In the process of work, all kinds of difficulties may hinder or entirely block development. Unexpected technical difficulties arise, as may interaction problems between people or new conditions that require new solutions. Developers can cope with many of these challenges on their own, but sometimes help is needed too. The Team lead monitors the development processes in the team and helps to identify and solve such situations.
+
+
+### Deputy Team lead
 
 
 
