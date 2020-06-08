@@ -156,11 +156,15 @@ In our experience, most of the recommendations that we make as a result of feedb
 
 ## Organizational Structure
 
-###
+### Teams
+ivelum works in teams, each working on their own projects. We try to keep teams small as the communication cost and the complexity of management grows exponentially in large teams. Currently we have 
+teams, with between two and six developers in each one.
 
-### 
+### Changing Teams
+Sometimes it happens,  and we certainly try to take your wishes into account. If you would like to work on another team or project, please let Alexandra or Denis know.
 
-### Teamlead
+
+### Team lead
 
 ### Deputy Teamlead
 
