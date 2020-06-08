@@ -4,6 +4,9 @@
 * [Annual Meetup](https://github.com/ivelum/job/wiki/English-(WIP)#annual-meetups)
 * [Hiring Process](https://github.com/ivelum/job/wiki/English-(WIP)#how-the-hiring-process-works)
 * [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/English-(WIP)#minimal-bureaucracy)
+* [Feedback](https://github.com/ivelum/job/wiki/English-(WIP)#feedback)
+* [Organizational Structure](https://github.com/ivelum/job/wiki/English-(WIP)##Organizational-Structure)
+
 
 ## About Us
 
@@ -147,8 +150,15 @@ In our experience, most of the recommendations that we make as a result of feedb
 
 6. Speed is the multiplier by which all of the above is multiplied.
 
+## Organizational Structure
 
+###
 
+### 
+
+### Teamlead
+
+### Deputy Teamlead
 
 
 
