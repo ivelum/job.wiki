@@ -197,10 +197,6 @@ Please note that at least one of your vacations per year must be at least two we
 
 ### How do you know how many  vacation days you have?
 
-To do this, we subtract the vacation days you have earned. 
-### For each year you are entitled to 28 calendar days of paid vacation, or 2.33 days for each month. We count the year from the date you were hired;
+To do this, we subtract from the amount of vacation days you have earned. For each year, you are entitled to 28 calendar days of paid vacation, or 2.33 days for each month. We count the year from the date you were hired;
 * You may take leave at any time after your probationary period;
 * The vacation days used are indicated in the [vacation schedule] (https://ivelum.teamplify.com/calendar/) (holidays are not included in the calculation).
-
-
-Translated with www.DeepL.com/Translator (free version)
