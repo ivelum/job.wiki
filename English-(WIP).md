@@ -1,12 +1,18 @@
 ## TOC
 * [About Us](https://github.com/ivelum/job/wiki/English-(WIP)#about-us)
-* [Working Here](https://github.com/ivelum/job/wiki/English-(WIP)#work-hours-and-remote-work)
+* [Working Here]
 * [Annual Meetup](https://github.com/ivelum/job/wiki/English-(WIP)#annual-meetups)
 * [Hiring Process](https://github.com/ivelum/job/wiki/English-(WIP)#how-the-hiring-process-works)
 * [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/English-(WIP)#minimal-bureaucracy)
 * [Feedback](https://github.com/ivelum/job/wiki/English-(WIP)#feedback)
 * [Organizational Structure](https://github.com/ivelum/job/wiki/English-(WIP)#Organizational-Structure)
+* [Vacation and Holidays](https://github.com/ivelum/job/wiki/English-(WIP)#Vacation-and-Holidays)
 
+_Note to ED, skip the following:_
+- https://github.com/ivelum/job/wiki/На-%22ты%22-или-на-%22вы%22%3F
+- https://github.com/ivelum/job/wiki/Обучение-английскому
+- https://github.com/ivelum/job/wiki/Программа-ДМС-в-России
+- https://github.com/ivelum/job/wiki/Релокация-в-Литву
 
 ## About Us
 
@@ -37,7 +43,7 @@ ivelum is a software company, specializing in large web development. We work on 
 We're also on [Instagram](https://www.instagram.com/ivelum_development/).
 
 
-### Working here.
+### Working Here-??
 
 This wiki collects helpful information about working with us. The table of contents is on the right, start with any topic that interests you.
 
@@ -179,3 +185,15 @@ If you've got the impression that the team lead is necessary for us to work effe
 When the lead's unavailable, be it on vacation, sick, or, in exceptional cases, entrenched in some critical area of technical technical development, the lead appoints a deputy. The deputy performs exactly the same functions as the lead would perform for as long as the lead's unavailable.
 
 Typically when the lead's available, such an assistant is not needed. and perhaps having one would even be harmful, as it would create ambiguity about the proper channels of communication. There should only be one lead on a team at any given time; so either the lead or the deputy, but never both.
+
+## Vacation and Holidays
+
+#### Planning a Vacation
+
+  Look at the vacation schedule and choose a time so as not to overlap with the vacations of your colleagues from your team. This is important so that the projects you are working on are not left unattended during your vacation;
+    Leave of up to and including 2 weeks does not require prior approval, provided that you report at least 3 weeks before the start of your leave. If your leave does not meet these criteria, please agree on it in advance with Alexandra Kosilova or Denis Stebunov;
+    Please note that at least one of your vacations per year must be at least two weeks long;
+    Enter the dates you have chosen into your holiday schedule. Try to plan your work so that important things do not hang out during your vacation;
+    Before you go on holiday, please make sure that the tasks you are working on are either completed or handed over to your teammates in advance, or you have explicitly agreed with all concerned that these tasks will be paused during your holiday.
+
+How do you determine how many days of vacation you have?
