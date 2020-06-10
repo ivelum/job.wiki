@@ -5,11 +5,7 @@
 
 **[Главная](https://github.com/ivelum/job/wiki/Home)**
 
----
-
 **[График и удаленная работа](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)**
-
----
 
 **[Ежегодные встречи](https://github.com/ivelum/job/wiki/Annual-meetups)**
 

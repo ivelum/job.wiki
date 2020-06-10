@@ -5,11 +5,7 @@
 
 **[Home](https://github.com/ivelum/job/wiki/Home-en-US)**
 
----
-
 **[Work hours and remote work.md](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work-en-US)**
-
----
 
 **[Annual meetups](https://github.com/ivelum/job/wiki/Annual-meetups-en-US)**
 
