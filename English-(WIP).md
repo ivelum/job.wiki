@@ -7,13 +7,12 @@
 * [Feedback](https://github.com/ivelum/job/wiki/English-(WIP)#feedback)
 * [Organizational Structure](https://github.com/ivelum/job/wiki/English-(WIP)#Organizational-Structure)
 * [Vacation and Holidays](https://github.com/ivelum/job/wiki/English-(WIP)#Vacation-and-Holidays)
-
-_Note to ED, skip the following:_
-- https://github.com/ivelum/job/wiki/На-%22ты%22-или-на-%22вы%22%3F
-- https://github.com/ivelum/job/wiki/Обучение-английскому
+<!---
+#_Note to ED, skip the following:_
+#- https://github.com/ivelum/job/wiki/На-%22ты%22-или-на-%22вы%22%3F-- https://github.com/ivelum/job/wiki/Обучение-английскому
 - https://github.com/ivelum/job/wiki/Программа-ДМС-в-России
 - https://github.com/ivelum/job/wiki/Релокация-в-Литву
-
+-->
 ## About Us
 
 ivelum is a software company, specializing in large web development. We work on projects with our partners in the U.S., and have our own projects as well. Some stats and facts:
