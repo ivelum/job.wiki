@@ -13,7 +13,7 @@
 
 **[Минимум бюрократии](https://github.com/ivelum/job/wiki/Minimal-bureaucracy)**
 
-**[На "ты" или на "вы"](https://github.com/ivelum/job/wiki/You-or-you)**
+**[На "ты" или на "вы"](https://github.com/ivelum/job/wiki/Informal-vs-formal-you)**
 
 **[Обратная связь для коллег](https://github.com/ivelum/job/wiki/Feedback)**
 
