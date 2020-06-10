@@ -187,12 +187,20 @@ Typically when the lead's available, such an assistant is not needed. and perhap
 
 ## Vacation and Holidays
 
-#### Planning a Vacation
+#### How to plan your vacation
 
-  Look at the vacation schedule and choose a time so as not to overlap with the vacations of your colleagues from your team. This is important so that the projects you are working on are not left unattended during your vacation;
-    Leave of up to and including 2 weeks does not require prior approval, provided that you report at least 3 weeks before the start of your leave. If your leave does not meet these criteria, please agree on it in advance with Alexandra Kosilova or Denis Stebunov;
-    Please note that at least one of your vacations per year must be at least two weeks long;
-    Enter the dates you have chosen into your holiday schedule. Try to plan your work so that important things do not hang out during your vacation;
-    Before you go on holiday, please make sure that the tasks you are working on are either completed or handed over to your teammates in advance, or you have explicitly agreed with all concerned that these tasks will be paused during your holiday.
+1. Look at the [vacation schedule] (https://ivelum.teamplify.com/calendar/), and if possible, choose a time that does not overlap with the vacation of your teammates,This is important to ensure that the projects you are working on are not left unattended during your vacation;
+2. 2 weeks of leave or less does not require prior approval, provided that you give at least 3 weeks notice before your it begins If your vacation does not meet criteria one or two, please agree on it in advance with Alexandra Kosilova or Denis Stebunov;
+Please note that at least one of your vacations per year must be at least two weeks long;
+4. Enter the dates you have chosen into your vacation schedule. Try to plan your work so that important things do not hang out during your vacation;
+5. Prior to taking your leave, please make sure that the tasks you are working on are either completed or handed over to your teammates in advance, or you have explicitly agreed that these tasks will be paused during your leave with everyone the tasks concerned.
 
-How do you determine how many days of vacation you have?
+### How do you know how many  vacation days you have?
+
+To do this, we subtract the vacation days you have earned. 
+### For each year you are entitled to 28 calendar days of paid vacation, or 2.33 days for each month. We count the year from the date you were hired;
+* You may take leave at any time after your probationary period;
+* The vacation days used are indicated in the [vacation schedule] (https://ivelum.teamplify.com/calendar/) (holidays are not included in the calculation).
+
+
+Translated with www.DeepL.com/Translator (free version)
