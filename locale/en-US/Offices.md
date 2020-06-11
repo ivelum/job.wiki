@@ -8,7 +8,7 @@ _**Address:** Vytauto g. 8, Vilnius 08118, 2nd floor._
 
 ### Voronezh
 
-Like many programmers, we prefer a quiet area and we don't like open offices. So our office has the traditional, unit layout. 1-3 people work in each office room. We also have a spacious kitchen and lounge area, where you will always find delicious tea and coffee, cookies, sandwiches and fresh fruit, as well as a pull-up/dip bar, balance board, darts, and, of course, the sofa and ottoman.  We pay for guarded parking in the courtyard of the business center for our employees, and, for our cyclists, we've installed a bike rack too. 
+Like many programmers, we prefer a quiet area and we don't like open offices. So our office has the traditional, unit layout. 1-3 people work in each office room. We also have a spacious kitchen and lounge area, where you will always find delicious tea and coffee, cookies, sandwiches and fresh fruit, as well as a pull-up/dip bar, balance board, darts, and, of course, a sofa and beanbags.  We pay for guarded parking in the courtyard of the business center for our employees, and, for our cyclists, we've installed a bike rack too. 
 
 _**Address:** 7E Moskovsky Prospect, business center Plaza, 3rd floor, offices 315-325 (odd side). Postal code - 394026, if you want to send something by mail, specify office number 317._
 
