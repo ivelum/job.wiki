@@ -7,7 +7,7 @@
 
 **[Work hours and remote work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)**
 
-**[Annual meetups](https://github.com/ivelum/job/wiki/Annual-meetups**
+**[Annual meetups](https://github.com/ivelum/job/wiki/Annual-meetups)**
 
 **[Hiring process](https://github.com/ivelum/job/wiki/Hiring-process)**
 
