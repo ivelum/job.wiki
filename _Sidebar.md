@@ -33,7 +33,7 @@
 
 **[Программа ДМС в России](https://github.com/ivelum/job/wiki/Medical-insurance-program-in-Russia)**
 
-**[Протокол реакции на инциденты](https://github.com/ivelum/job/wiki/Incidents-response-guide.md)**
+**[Протокол реакции на инциденты](https://github.com/ivelum/job/wiki/Incidents-response-guide)**
 
 **[Процесс разработки](https://github.com/ivelum/job/wiki/Development-process)**
 
