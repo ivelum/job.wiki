@@ -5,50 +5,50 @@
 
 **[Главная](https://github.com/ivelum/job/wiki/Home)**
 
-**[График и удаленная работа](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)**
+**[График и удаленная работа](https://github.com/ivelum/job/wiki/График-и-удаленная-работа)**
 
-**[Ежегодные встречи](https://github.com/ivelum/job/wiki/Annual-meetups)**
+**[Ежегодные встречи](https://github.com/ivelum/job/wiki/Ежегодные-встречи)**
 
-**[Как происходит прием на работу](https://github.com/ivelum/job/wiki/Hiring-process)**
+**[Как происходит прием на работу](https://github.com/ivelum/job/wiki/Как-происходит-прием-на-работу)**
 
-**[Минимум бюрократии](https://github.com/ivelum/job/wiki/Minimal-bureaucracy)**
+**[Минимум бюрократии](https://github.com/ivelum/job/wiki/Минимум-бюрократии)**
 
-**[На "ты" или на "вы"](https://github.com/ivelum/job/wiki/Informal-vs-formal-you)**
+**[На "ты" или на "вы"](https://github.com/ivelum/job/wiki/На-"ты"-или-на-"вы")**
 
-**[Обратная связь для коллег](https://github.com/ivelum/job/wiki/Feedback)**
+**[Обратная связь для коллег](https://github.com/ivelum/job/wiki/Обратная-связь-для-коллег)**
 
-**[Обучение английскому](https://github.com/ivelum/job/wiki/Learning-English)**
+**[Обучение английскому](https://github.com/ivelum/job/wiki/Обучение-английскому)**
 
-**[Организационная структура](https://github.com/ivelum/job/wiki/Organizational-structure)**
+**[Организационная структура](https://github.com/ivelum/job/wiki/Организационная-структура)**
 
-**[Отпуск](https://github.com/ivelum/job/wiki/Vacation-and-holidays)**
+**[Отпуск](https://github.com/ivelum/job/wiki/Отпуск)**
 
-**[Офисы](https://github.com/ivelum/job/wiki/Offices)**
+**[Офисы](https://github.com/ivelum/job/wiki/Офисы)**
 
-**[Пакет компенсаций](https://github.com/ivelum/job/wiki/Compensations)**
+**[Пакет компенсаций](https://github.com/ivelum/job/wiki/Пакет-компенсаций)**
 
-**[Постановка задач](https://github.com/ivelum/job/wiki/Setting-tasks)**
+**[Постановка задач](https://github.com/ivelum/job/wiki/Постановка-задач)**
 
-**[Правила работы с исходным кодом](https://github.com/ivelum/job/wiki/Codestyle)**
+**[Правила работы с исходным кодом](https://github.com/ivelum/job/wiki/Правила-работы-с-исходным-кодом)**
 
-**[Программа ДМС в России](https://github.com/ivelum/job/wiki/Medical-insurance-program-in-Russia)**
+**[Программа ДМС в России](https://github.com/ivelum/job/wiki/Программа-ДМС-в-России)**
 
-**[Протокол реакции на инциденты](https://github.com/ivelum/job/wiki/Incidents-response-guide)**
+**[Протокол реакции на инциденты](https://github.com/ivelum/job/wiki/Протокол-реакции-на-инциденты)**
 
-**[Процесс разработки](https://github.com/ivelum/job/wiki/Development-process)**
+**[Процесс разработки](https://github.com/ivelum/job/wiki/Процесс-разработки)**
 
-**[Рабочий компьютер](https://github.com/ivelum/job/wiki/Computer-for-work)**
+**[Рабочий компьютер](https://github.com/ivelum/job/wiki/Рабочий-компьютер)**
 
-**[Релокация в Литву](https://github.com/ivelum/job/wiki/Relocation-to-Lithuania)**
+**[Релокация в Литву](https://github.com/ivelum/job/wiki/Релокация-в-Литву)**
 
-**[Средства коммуникации](https://github.com/ivelum/job/wiki/Communication)**
+**[Средства коммуникации](https://github.com/ivelum/job/wiki/Средства-коммуникации)**
 
-**[Телемосты](https://github.com/ivelum/job/wiki/Online-meetings)**
+**[Телемосты](https://github.com/ivelum/job/wiki/Телемосты)**
 
-**[Технологии](https://github.com/ivelum/job/wiki/Technology)**
+**[Технологии](https://github.com/ivelum/job/wiki/Технологии)**
 
-**[Требования по защите данных](https://github.com/ivelum/job/wiki/Security-requirements)**
+**[Требования по защите данных](https://github.com/ivelum/job/wiki/Требования-по-защите-данных)**
 
-**[Фирменный стиль](https://github.com/ivelum/job/wiki/Corporate-style)**
+**[Фирменный стиль](https://github.com/ivelum/job/wiki/Фирменный-стиль)**
 
-**[Что почитать](https://github.com/ivelum/job/wiki/Something-to-read)**
+**[Что почитать](https://github.com/ivelum/job/wiki/Что-почитать)**
