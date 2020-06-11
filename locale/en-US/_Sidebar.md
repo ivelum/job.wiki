@@ -3,7 +3,7 @@
 
 ***
 
-**[Home](https://github.com/ivelum/job/wiki/Home-en-US)**
+**[Home](https://github.com/ivelum/job/wiki/Home-EN)**
 
 **[Work hours and remote work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)**
 
