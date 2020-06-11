@@ -13,7 +13,11 @@ In our experience, most of the recommendations that we make as a result of feedb
 
 1. Communication and teamwork. The ability to express your thoughts in an accurate and timely way is unfortunately not an innate quality of many engineers, but it is one of the most valuable skills in our work. So it needs to be developed.
 2. A product approach to problem analysis. Do not ask "how" to do something, ask "why" and look for solutions yourself. It requires creativity, discussion, and the ability to work with uncertainty and make quality decisions independently;
-3. ability to build good and relevant abstractions, A.K.A. design. The most significant parts are the quality of the code and the quality of the whole system;
-4. usability. This is not about beautiful pictures or a cute display.It's about any interface that the user interacts with, and about user convenience in the widest sense. An API is also the interface,  as is the command line. Even function signatures are  interfaces. And, of course, the visual interface is also the interface;
+3. Ability to build good and relevant abstractions, A.K.A. design. The most significant parts are the quality of the code and the quality of the whole system;
+4. Usability. This is not about beautiful pictures or a cute display. It's about
+   any interface that the user interacts with, and about user convenience in the
+   widest sense. An API is also the interface, as is the command line. Even
+   function signatures are  interfaces. And, of course, the interface is also
+   the interface;
 5. Testing code and pushing it to the production without any downtime or other trouble for users. This includes an understanding of manual testing, automated testing, migrations, and so on;
-6. Speed is the multiplier by which all of the above is multiplied.
+6. Speed is the multiplier by which all of the above is considered.
