@@ -1,5 +1,3 @@
-## Organizational Structure
-
 ### Teams
 
 ivelum works in teams, and each team usually focuses on one project (though many projects are related).    We try to keep teams small, as the cost of communication and the complexity of management both grow exponentially in large teams. Currently we have five teams, each with two to six developers.

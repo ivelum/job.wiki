@@ -1,5 +1,3 @@
-## Vacation and Holidays
-
 #### How to plan your vacation
 
 1. Look at the [vacation schedule] (https://ivelum.teamplify.com/calendar/), and if possible, choose a time that does not overlap with the vacation of your teammates,This is important to ensure that the projects you are working on are not left unattended during your vacation;

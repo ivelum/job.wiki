@@ -1,5 +1,3 @@
-## Feedback
-
 ### Format and frequency
 
 When you work with us, sometimes you'll get a message with something like this:

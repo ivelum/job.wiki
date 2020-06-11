@@ -1,5 +1,3 @@
-## Minimal bureaucracy™
- 
 _MD: Minimum, or minimal?_
 You might be wondering what "minimal bureaucracy" actually means in practice.
 

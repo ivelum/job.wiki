@@ -1,5 +1,3 @@
-## How the hiring process works
-
 **Step #0:** Application. This is for full-stack developers. If it's about some other job, or if you have any questions, please email us at job@ivelum.com
 
 **Step #1:** Interviews. You'll need to interview with someone from the team, and probably do a few programming challenges at home.
