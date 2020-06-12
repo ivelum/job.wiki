@@ -21,7 +21,7 @@
 
 **[Offices](https://github.com/ivelum/job/wiki/Offices)**
 
-**[Compensations](https://github.com/ivelum/job/wiki/Compensations)**
+**[Compensation Package](https://github.com/ivelum/job/wiki/Compensation-Package.md)**
 
 **[Setting tasks](https://github.com/ivelum/job/wiki/Setting-tasks)**
 
