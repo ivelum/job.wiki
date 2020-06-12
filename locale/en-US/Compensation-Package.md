@@ -53,8 +53,7 @@ Stebunov.
 Contact Galina Nikolaevna or Olga within 90 days of the purchase. You will need
 a scan or photo of the purchase receipt and a brief explanation of what the
 purchase was. If you live in Russia and are interested in participating in the
-[corporate DMS program from Alliance]
-(https://github.com/ivelum/job/wiki/Программа-ДМС-в-России), please contact Olga
+[corporate DMS program from Alliance](https://github.com/ivelum/job/wiki/Программа-ДМС-в-России), please contact Olga
 for information about the current rates and the entry process to the program.
 
 Three factors limit the amount of reimbursement you can get for a purchase: 1)
