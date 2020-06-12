@@ -12,10 +12,15 @@ with us. There is no limit to the number of applications for compensation.
 ### Available compensation categories
 
 1. Your health insurance and other paid health services - compensation up to
-100%. This includes any coverage of your choice, as well as payment for 
-treatment at any clinic, fitness center, gym, pool,massage and sensory deprivation clinic (floating chamber).
+100%. This includes any coverage of your choice, as well as payment for
+treatment at any clinic, fitness center, gym, pool,massage and sensory
+deprivation clinic (floating chamber).
 
-2. training - compensation up to 100%. This includes training in any area that is directly related to your job, as well as additional English classes beyond the standard program.
+
+2. Training - compensation up to 100%. This includes training in any area that
+is directly related to your job, as well as additional English classes beyond
+the standard program.
+
 
 3. Purchase or upgrade of work equipment - up to 50% compensation. This includes
 buying, upgrading, or repairing your personal computer for work (provided you
@@ -43,8 +48,6 @@ company will bear all the costs associated with the conference, including
 tickets and accommodation. The report must be approved in advance by Denis
 Stebunov.
 
-TO BE EDITED:
-
 ### How to apply for compensation
 
 Contact Galina Nikolaevna or Olga within 90 days of the purchase. You will need
@@ -54,27 +57,27 @@ purchase was. If you live in Russia and are interested in participating in the
 (https://github.com/ivelum/job/wiki/Программа-ДМС-в-России), please contact Olga
 for information about the current rates and the entry process to the program.
 
-Three factors limit the amount of compensation: 1) 1) how much you have left  on
-the balance of your compensation budget; 2)the percentage limit on each category
-(eg. 50% for travel); 3) your desire. If for some reason you do not want to
-spend most of your budget on this purchase at once, you can claim a smaller
-amount for compensation (note - this decision cannot be changed
-later).
+Three factors limit the amount of reimbursement you can get for a purchase: 1)
+how much you have left on the balance of your compensation budget; 2)the
+percentage limits on certain compensation  categories 
+(eg. 50% for travel); 3) your desire. If for whatever reason you do not want to
+spend your budget getting the most compensation possible for a purchase, you are
+free to claim a smaller amount for compensation (note - this decision cannot be
+changed later).
 
-Refunds are only paid after the service has been provided, the ticket has been
-traveled and the purchase has been delivered and accepted by the buyer. With
-regard to purchases: If you return the purchased device to the store within one
-year after receiving the compensation, or sell it, or give it to a gift or
-transfer it to a third party for use, the compensation paid for it is
-refundable.
+Refunds are only paid after the service has been provided, the travel has been
+traveled, or the purchase has been delivered and accepted by the buyer. With
+regard to purchases: if you return the purchased device to the store within one
+year of receiving the compensation, or sell it, or give it as a gift or
+transfer it to a third party for use, the compensation given for it is
+refundable. 
 
 If the purchase is made in a currency other than USD, the refund will be
-converted into USD at the Forex exchange rate on the day you apply for a refund.
+converted into USD at the exchange rate that existed on the Forex on the day
+when you applied for a refund.
 
-The compensation budget is allocated for one year and is not cumulative (the
-unspent balance is not carried forward to the following year). Compensation is
-deducted from the budget for the year in which you work for us on the day 
-you apply for compensation.
-
-
+The compensation budget is allocated for one year and is not cumulative (ie, the
+unspent balance is not carried forward to the following year). The year of the
+day when you apply for compensation determines what year's budget the
+compensation deducted from.
 
