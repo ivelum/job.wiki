@@ -26,7 +26,7 @@ behind it. Do not start a task if the goals are not clear. Ask questions.
 
 ### Don't get carried away with describing "how."
 
-Let the task doer find the best way to do it. Make sure that you have clearly
+Let the task doer find the best way to do the task. Make sure that you have clearly
 outlined the "what" you want to do and the "why" of it (see previous paragraph),
 and then let the person who's assigned the task act for themselves. If you
 already see a particular way to solve the task that you think is promising,
@@ -45,9 +45,9 @@ which may be better. Tasks explicitly saying "how" run into two main dangers:
    restrictions, is the one who is most capable about making decisions to solve it.
 
 2) Secondly, restricting the ability to find a solution on one's own will only
-   demotivate someone who can think─and loves to think─with their own heads, and
-   is not afraid of responsibility. These are the people who bring the greatest
-   benefit to a project. You should be interested in finding such people and
-   giving them room to work how they please. Besides, being able to really
-   influence a product is a much cooler "bun" than any amount of tea
+   demotivate someone who's not afraid of responsibility and can think─and loves
+   to think─with their own heads. These people bring the greatest
+   benefit to a project. You should be interested in finding them and
+   giving them room to work comfortably. Besides, being able to truly
+   influence a product is a far cooler "bun" than any amount of tea
    and cookies.
