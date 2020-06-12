@@ -4,7 +4,7 @@ ivelum works in teams, and each team usually focuses on one project (though many
 
 ### Changing Teams
 
-Sometimes it happens,  and we certainly try to take your wishes into account. If you would like to work on another team or project, please let Alexandra or Denis know.
+Sometimes it happens, and we certainly try to take your wishes into account. If you would like to work on another team or project, please let Alexandra or Denis know.
 
 ### Team lead
 
