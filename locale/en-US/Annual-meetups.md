@@ -1,4 +1,4 @@
-We mostly work remotely, but once a year, typically in August or September, we get together to meet up in person. These business trips are a mixture of work and fun, and it gives our new team members the opportunity to meet their colleagues face-to-face. At these meetups, we usually have technical presentations, work-related discussions, and of course, bars, tours, and trips to other places of interest.
+We mostly work remotely, but once a year we get together to meet up in person. These business trips are a mixture of work and fun, and it gives our new team members the opportunity to meet their colleagues face-to-face. At these meetups, we usually have technical presentations, work-related discussions, and of course, trips to bars, tours, and excursions to places of interest
 
 The last meetings were held in these cities:
 
