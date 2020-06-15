@@ -1,15 +1,16 @@
-Code formatting is important. You read code far more often than you
-write it, and not only your code but other people's as well. When the code is
-written in a good, uniform style, it's much easier to read, and more enjoyable too.
-The eyes don't have to "stumble" all over the design and the reader can quickly
-grasp the code's essence. This section contains our rules for
+This section contains our rules for
 working with source code, which we try to follow on all our projects.
+
+Code formatting is important. You spend far more time reading code, both your own and other people's, than you doing writing it. When the code is
+written in a good, uniform style, it's much easier to read, and more enjoyable too.
+The eyes don't have to "stumble" all over the text and the reader can quickly
+grasp the code's essence. 
 
 ### English only
 
 The names of all file, variables, and data structures should be in English.
 Additionally, all functions, parameters, classes, methods, comments, basic
-documentation,tables and fields in the database, commit headers, branch names,
+documentation, database tables and fields, commit headers, branch names,
 etc. must be strictly in English. Try to write competently. Correct any errors
 or misprints that you notice.
 
