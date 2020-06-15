@@ -18,7 +18,7 @@ Sometimes the question arises - what to write if there haven't been any concrete
 
 If Friday is a public holiday this week or if you are starting your holiday and are taking over this Friday, then write a report on the last working day before Friday.
 
-#### If Friday doesn't work out
+#### If Friday doesn't work out...
 
 If something comes up before you write the report, just write it as soon you can the next time you come online.
 
