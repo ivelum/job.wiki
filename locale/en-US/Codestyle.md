@@ -1,7 +1,7 @@
 This section contains our rules for
 working with source code, which we try to follow on all our projects.
 
-Code formatting is important. You spend far more time reading code, both your own and other people's, than you doing writing it. When the code is
+Code formatting is important. You spend far more time reading code (both your own and other people's) than you doing writing it. When the code is
 written in a good, uniform style, it's much easier to read, and more enjoyable too.
 The eyes don't have to "stumble" all over the text and the reader can quickly
 grasp the code's essence. 
@@ -19,7 +19,7 @@ or misprints that you notice.
 Naming can be difficult. But that's the way it has to be :-). Whatever you name
 (a variable, a file, a commit, a section in the documentation or anything
 else), try to make the name as clear and easy to read as possible. All things
-being equal, concise names better than long names, but brevity should not come
+being equal, concise names are better than long names, but brevity should not come
 at the expense of clarity and readability. 
 
 Take, for example, these two commit headers:
@@ -57,7 +57,7 @@ The length of the commit header is limited to 72 characters. Longer headers are 
 
 Do not leave any commented and unused code blocks in the project. If in future you need to see how it used to be or roll back to the previous version, you have version control for that.
 
-### Observe copyrights and NDA
+### Observe copyrights and the NDA
 
 If you include third-party source code or components in a project, please be
 sure the license allows it.
