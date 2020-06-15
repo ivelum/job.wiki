@@ -32,7 +32,7 @@ the place where it was applied are immediately clear.
 ### Follow the codestyles
 
 * Python - [PEP 8] (https://www.python.org/dev/peps/pep-0008/), our maximum
-string length is 80 characters. See also [PEP 8]. [Style corrections by David
+string length is 80 characters. See also [Style corrections by David
 Cramer](https://gist.github.com/dcramer/5094200). We use Flake8 and isort to
 automatically check the code file.
 * JavaScript - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). We use ESLint to check the code file.
