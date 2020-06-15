@@ -23,7 +23,7 @@
 
 **[Compensation Package](https://github.com/ivelum/job/wiki/Compensation-Package)**
 
-**[Setting tasks](https://github.com/ivelum/job/wiki/Setting-a-Task)**
+**[Setting a task](https://github.com/ivelum/job/wiki/Setting-a-Task)**
 
 **[Codestyle](https://github.com/ivelum/job/wiki/Codestyle)**
 
