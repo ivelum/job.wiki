@@ -1,15 +1,16 @@
-Code formatting is important. You read code far more often than you
-write it, and not only your code but other people's as well. When the code is
-written in a good, uniform style, it's much easier to read, and more enjoyable too.
-The eyes don't have to "stumble" all over the design and the reader can quickly
-grasp the code's essence. This section contains our rules for
+This section contains our rules for
 working with source code, which we try to follow on all our projects.
+
+Code formatting is important. You spend far more time reading code (both your own and other people's) than you doing writing it. When the code is
+written in a good, uniform style, it's much easier to read, and more enjoyable too.
+The eyes don't have to "stumble" all over the text and the reader can quickly
+grasp the code's essence. 
 
 ### English only
 
 The names of all file, variables, and data structures should be in English.
 Additionally, all functions, parameters, classes, methods, comments, basic
-documentation,tables and fields in the database, commit headers, branch names,
+documentation, database tables and fields, commit headers, branch names,
 etc. must be strictly in English. Try to write competently. Correct any errors
 or misprints that you notice.
 
@@ -18,7 +19,7 @@ or misprints that you notice.
 Naming can be difficult. But that's the way it has to be :-). Whatever you name
 (a variable, a file, a commit, a section in the documentation or anything
 else), try to make the name as clear and easy to read as possible. All things
-being equal, concise names better than long names, but brevity should not come
+being equal, concise names are better than long names, but brevity should not come
 at the expense of clarity and readability. 
 
 Take, for example, these two commit headers:
@@ -31,7 +32,7 @@ the place where it was applied are immediately clear.
 ### Follow the codestyles
 
 * Python - [PEP 8] (https://www.python.org/dev/peps/pep-0008/), our maximum
-string length is 80 characters. See also [PEP 8]. [Style corrections by David
+string length is 80 characters. See also [Style corrections by David
 Cramer](https://gist.github.com/dcramer/5094200). We use Flake8 and isort to
 automatically check the code file.
 * JavaScript - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). We use ESLint to check the code file.
@@ -56,7 +57,7 @@ The length of the commit header is limited to 72 characters. Longer headers are 
 
 Do not leave any commented and unused code blocks in the project. If in future you need to see how it used to be or roll back to the previous version, you have version control for that.
 
-### Observe copyrights and NDA
+### Observe copyrights and the NDA
 
 If you include third-party source code or components in a project, please be
 sure the license allows it.
