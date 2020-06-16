@@ -7,40 +7,40 @@
 
 **[Work hours and remote work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)**
 
-**[Annual meetups](https://github.com/ivelum/job/wiki/Annual-meetups)**
+**[Annual Meetups](https://github.com/ivelum/job/wiki/Annual-meetups)**
 
-**[Hiring process](https://github.com/ivelum/job/wiki/Hiring-process)**
+**[Hiring Process](https://github.com/ivelum/job/wiki/Hiring-process)**
 
-**[Minimal bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-bureaucracy)**
+**[Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-bureaucracy)**
 
 **[Feedback](https://github.com/ivelum/job/wiki/Feedback)**
 
-**[Organizational structure](https://github.com/ivelum/job/wiki/Organizational-structure)**
+**[Organizational Structure](https://github.com/ivelum/job/wiki/Organizational-structure)**
 
-**[Vacation and holidays](https://github.com/ivelum/job/wiki/Vacation-and-holidays)**
+**[Vacation and Holidays](https://github.com/ivelum/job/wiki/Vacation-and-holidays)**
 
 **[Offices](https://github.com/ivelum/job/wiki/Offices)**
 
 **[Compensation Package](https://github.com/ivelum/job/wiki/Compensation-Package)**
 
-**[Setting a task](https://github.com/ivelum/job/wiki/Setting-a-Task)**
+**[Setting a Task](https://github.com/ivelum/job/wiki/Setting-a-Task)**
 
 **[Codestyle](https://github.com/ivelum/job/wiki/Codestyle)**
 
-**[Incidents response guide](https://github.com/ivelum/job/wiki/Incidents-response-guide)**
+**[Incident Response Guide](https://github.com/ivelum/job/wiki/Incident-response-guide)**
 
-**[Development process](https://github.com/ivelum/job/wiki/Development-process)**
+**[Development Process](https://github.com/ivelum/job/wiki/Development-process)**
 
-**[Computer for work](https://github.com/ivelum/job/wiki/Computer-for-work)**
+**[Computer for Work](https://github.com/ivelum/job/wiki/Computer-for-work)**
 
 **[Communication](https://github.com/ivelum/job/wiki/Communication)**
 
-**[Online meetings](https://github.com/ivelum/job/wiki/Online-meetings)**
+**[Online Meetings](https://github.com/ivelum/job/wiki/Online-meetings)**
 
 **[Technology](https://github.com/ivelum/job/wiki/Technology)**
 
-**[Security requirements](https://github.com/ivelum/job/wiki/Security-requirements)**
+**[Security Requirements](https://github.com/ivelum/job/wiki/Security-requirements)**
 
-**[Corporate style](https://github.com/ivelum/job/wiki/Corporate-style)**
+**[Corporate Style](https://github.com/ivelum/job/wiki/Corporate-style)**
 
-**[Something to read](https://github.com/ivelum/job/wiki/Something-to-read)**
+**[Something to Read](https://github.com/ivelum/job/wiki/Something-to-read)**
