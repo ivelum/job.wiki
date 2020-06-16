@@ -24,8 +24,7 @@ the standard program.
 
 3. Purchase or upgrade of work equipment - up to 50% compensation. This includes
 buying, upgrading, or repairing your personal computer for work (provided you
-have not been assigned a [company computer]
-(https://github.com/ivelum/job/wiki/Рабочий-компьютер)*), as well as an
+have not been assigned a [company computer](https://github.com/ivelum/job/wiki/computer-for-work)*), as well as an
 additional monitor, desk, chair, sofa, or CO2 detector. Also included in this
 category is the mobile phone that you use to work (that is, you must have a
 mobile Internet package permanently activated on it, working Slack, mail,
