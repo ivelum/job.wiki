@@ -12,8 +12,8 @@ one working before they are resolved are not counted as incidents.
 ### First Reaction
 
 Responding to incidents is the direct responsibility of all engineers at ivelum.
-If critical problems the production are detected, the person who is closest to
-the project site (the person who is online now or has received a signal from the
+If critical problems the production are detected, the person who is in the
+nearest proximity to the problem should deal with it. This would be the person who is online now or has received a signal from the
 automated notification system) starts to deal with it. If there is no one online
 and the problem is detected by the client themselves, then they will call the
 mobile numbers of people closest to the project. Order of action:
