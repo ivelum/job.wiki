@@ -10,7 +10,7 @@
 
 ### Web Projects on Python
 
-* The main stack is Python 3.8, Django 3.0, and Celery *
+* The main stack is Python 3.8, Django 3.0, and Celery 
 * API - GraphQL or REST
 * Favorite template engine - Jinja2
 * Databases - Postgres or MySQL (in production - RDS or Aurora), Redis (in production - ElastiCache), S3
