@@ -37,7 +37,7 @@
 
 **[Online Meetings](https://github.com/ivelum/job/wiki/Online-meetings)**
 
-**[Technology](https://github.com/ivelum/job/wiki/Technology)**
+**[Tech Stack](https://github.com/ivelum/job/wiki/Tech-Stack)**
 
 **[Security Requirements](https://github.com/ivelum/job/wiki/Security-requirements)**
 
