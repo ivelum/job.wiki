@@ -2,11 +2,11 @@
 
 * Cloud Platform - AWS
 * Code Hosting - Github
-* CDN - MaxCDN, CloudFront *
-* Email Services - SES, MailChimp, Mandrill *
+* CDN - MaxCDN, CloudFront 
+* Email Services - SES, MailChimp, Mandrill 
 * Monitoring - Sentry, Datadog, CloudWatch
-* Task management - JIRA, Trello *
-* Communication - Slack, Zoom *
+* Task management - JIRA, Trello 
+* Communication - Slack, Zoom 
 
 ### Web Projects on Python
 
