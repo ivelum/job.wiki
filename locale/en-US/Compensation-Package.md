@@ -9,7 +9,7 @@ partition it however you want, and you can start spending it from the first day
 of your work
 with us. There is no limit to the number of applications for compensation.
 
-### Available compensation categories
+### Available Compensation Categories
 
 1. Your health insurance and other paid health services - compensation up to
 100%. This includes any coverage of your choice, as well as payment for
