@@ -7,7 +7,6 @@ ivelum is a software company, specializing in large web development. We work on 
 * Our projects have almost 3 million total users;
 * Our technology stack is based on Python, JavaScript, AWS;
 * We have a distributed team. Our employees work in the following cities:
-    * Berdsk
     * Alexandrovka
     * Vilnius (office)
     * Voronezh (office)
