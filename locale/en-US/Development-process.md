@@ -12,9 +12,16 @@ another to accelerating development or improving its quality.
 
 ### Development Framework
 
+<<<<<<< HEAD
 Our key development framework is getting competent people involved
 in a project and letting them organize their work as they see fit. A few years ago,
 when SCRUM was at the height of fashion, we too were tempted to try it. We won't do that again.:-)
+=======
+Our key methodology for working on the project is get competent people involved
+in a project and let them organize the process as they see fit. A few years ago,
+when SCRUM was at the height of fashion, we too were tempted to try it and gave
+it a try. We won't do that anymore. :-)
+>>>>>>> fdff7999d01d015bcdab82385d8471d9f858bbf2
 
 ### Communication with the customer
 
@@ -22,8 +29,7 @@ All our developers are able to communicate with the customer directly. There are
 no games of telephone between layers of managers, analysts, etc. We have
 managers, but their role is not being a vessel of information, but rather to solve various
 organizational issues, helping developers fully focus on the project and not
-get distracted by unrelated details. Of course they also help solve communication problems in
-communication when they arise.
+get distracted by unrelated details. Of course they also help solve communication problems in communication when they arise.
 
 In communicating with the customer, we try to keep our work as transparent as
 possible and demonstrate results frequently. In return for our openness, we ask
@@ -38,8 +44,8 @@ We don't have any dedicated testers. We used to have them, but gradually came to
 a point where it became the responsibility of the developers to test their own
 work, because it is faster and more efficient. Naturally, we actively rely on 
 automated testing. Recommended literature on this topic:
-- [Write tests. Not too many. Mostly integration.] (https://kentcdodds.com/blog/write-tests)
-- [How Google tests software] (https://www.google.com/search?q=how+google+tests+software)
+- [Write tests. Not too many. Mostly integration.](https://kentcdodds.com/blog/write-tests)
+- [How Google tests software](https://www.google.com/search?q=how+google+tests+software)
 
 ### GitHub
 
