@@ -15,7 +15,7 @@ another to accelerating development or improving its quality.
 Our key methodology for working on the project is get competent people involved
 in a project and let them organize the process as they see fit. A few years ago,
 when SCRUM was at the height of fashion, we too were tempted to try it and gave
-it a try. We won't do that anymore.:-)
+it a try. We won't do that anymore. :-)
 
 ### Communication with the customer
 
@@ -23,8 +23,7 @@ All our developers are able to communicate with the customer directly. There are
 no games of telephone between layers of managers, analysts, etc. We have
 managers, but their role is not being a vessel of information, but rather to solve various
 organizational issues, helping developers fully focus on the project and not
-get distracted by unrelated details. Of course they also help solve communication problems in
-communication when they arise.
+get distracted by unrelated details. Of course they also help solve communication problems in communication when they arise.
 
 In communicating with the customer, we try to keep our work as transparent as
 possible and demonstrate results frequently. In return for our openness, we ask
