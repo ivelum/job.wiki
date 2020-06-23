@@ -12,16 +12,9 @@ another to accelerating development or improving its quality.
 
 ### Development Framework
 
-<<<<<<< HEAD
 Our key development framework is getting competent people involved
-in a project and letting them organize their work as they see fit. A few years ago,
+and letting them organize their work as they see fit. A few years ago,
 when SCRUM was at the height of fashion, we too were tempted to try it. We won't do that again.:-)
-=======
-Our key methodology for working on the project is get competent people involved
-in a project and let them organize the process as they see fit. A few years ago,
-when SCRUM was at the height of fashion, we too were tempted to try it and gave
-it a try. We won't do that anymore. :-)
->>>>>>> fdff7999d01d015bcdab82385d8471d9f858bbf2
 
 ### Communication with the customer
 
@@ -74,44 +67,56 @@ development, we use the same image for the project environment as the one in pro
 
 ### Continuous Deployment
 
-For all of our our projects, we push code to production at a continuous supply. Commits in the master branch lead to Jenkins immediately starting an automated build of the project, running critical tests, and if all is well, immediately putting the new version into the production.
+For all of our our projects, we push code to production continously. Commits in
+the master branch immediately initiate an immediate automated Jenkins build
+of the project that runs critical tests. If everything passes, the new version
+is immediately pushed to production.
 
 The build scripts in production are configured so that users don't notice
-anything, and we try to reduce the probability of downtime down to zero. This allows us
+anything, and we try to eliminate the probability of downtime. This allows us
 to push code to production frequently─several or even dozens of
 times a day─and to do so constantly .
 
-Well-configured layout scripts are very helpful for Zero Downtime, but some
-things developers an eye on, in particular the approach to database migration. Here
+Well-configured layout scripts are very helpful for Zero Downtime, but there are
+things a developer needs to keep an eye on, in particular the approach to database migration. Here
 is a recommended article on how to migrate a database in prod without
 downtime:
 
-- [How We Release So Frequently] (https://sbg.technology/2016/02/02/how-we-release-so-frequently/)
+- [How We Release So Frequently](https://sbg.technology/2016/02/02/how-we-release-so-frequently/)
 
 ### Monitoring
 
-Monitoring is the most important component for ensuring a stable operation. We
+Monitoring is the most important tool for ensuring a stable operation. We
 use Sentry for error monitoring, and Datadog and AWS CloudWatch for monitoring
 servers and applications.
 
 ### The Master Branch is the only Branch
 
-Creating a new branch to work on large features is common practice for many
-projects. The idea is that disruptions from new code will not affect users or
-other developers. Then, once the feature is complete, the branch is merged with
-master, typically bringing an ensuing period of instability
-that lasts until the integration issues are eliminated.
+A conventional practice of the industry is to create a new branch whenever work
+begins on a large new feature. In theory, such isolation prevents
+new code from disrupting user or or developer activity. And only once the
+feature is complete is the branch is merged with
+master. In practice, the merge typically brings an ensuing period of instability
+that lasts until the integration issues have eliminated.
 
-This approach does not work for us because we use Continuous Deployment and release several times a day. Firstly, the sudden appearance of large blocks of new code in the master is undesirable because it makes code review difficult and increases the probability of errors. Secondly, the project is moving forward at such a speed that it is very impractical for developers to stay isolated on their branch for a long period of time. By the time they start pouring in their branch, the master will already look so different that integration will be labor-intensive and easily prone to errors.
+However, we use Continuous Deployment and release several times a day. As a
+result, this approach to versioning is unsuitable for us, for multiple reasons.
+First, the sudden appearance of a large block of new code in the master branch
+makes code review difficult and increases the
+probability of errors. Second, our projects advance at a velocity that
+would make it extremely impractical for developers to stay isolated on their branch for
+any extended period of time. By the time they start merging their branch, the
+master will already be so different that integration will be labor-intensive
+and error-prone.
 
-Sometimes in some exceptional cases we create additional branches to the master,
+Sometimes, in exceptional cases, we create additional branches to the master,
 but we try to make sure that they don't live long and are removed as soon as
 possible. If you haven't mastered our development process very well yet, here's
-an example rule - how to determine if you can create a new public branch: "no,
-no". Of course, this only applies to branches in the main Github repository. If
-for any reason you are comfortable working with branches in your local
-development environment, please do so. But no branches should be allowed in the
-main repository, and neither should any traces of their use (commits like
+a rule good rule of thumb: when determining if you should create a new public
+branch, the answer is "no, no". Of course, this only applies to branches in the main Github repository. If
+for whatever reason you are comfortable working with branches in your local
+development environment, please do so. But no branches should be in the
+main repository, and neither should any traces of branching(eg, commits like
 "merge").
 
 ### Code review
