@@ -38,8 +38,8 @@ We don't have any dedicated testers. We used to have them, but gradually came to
 a point where it became the responsibility of the developers to test their own
 work, because it is faster and more efficient. Naturally, we actively rely on 
 automated testing. Recommended literature on this topic:
-- [Write tests. Not too many. Mostly integration.] (https://kentcdodds.com/blog/write-tests)
-- [How Google tests software] (https://www.google.com/search?q=how+google+tests+software)
+- [Write tests. Not too many. Mostly integration.](https://kentcdodds.com/blog/write-tests)
+- [How Google tests software](https://www.google.com/search?q=how+google+tests+software)
 
 ### GitHub
 
