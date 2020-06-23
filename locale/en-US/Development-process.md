@@ -92,27 +92,26 @@ servers and applications.
 
 ### The Master Branch is the only Branch
 
-A conventional practice of the industry is to create a new branch whenever work
-begins on a large new feature. In theory, such isolation prevents
-new code from disrupting user or or developer activity. And only once the
+It's a conventional practice in the industry to create a new branch whenever work
+begins on a large new feature. Only once the
 feature is complete is the branch is merged with
-master. In practice, the merge typically brings an ensuing period of instability
-that lasts until the integration issues have eliminated.
+master. In theory, such isolation prevents
+new code from disrupting user or developer activity. In practice, the merge typically brings an ensuing period of instability
+that lasts until the integration issues have been resolved.
 
 However, we use Continuous Deployment and release several times a day. As a
-result, this approach to versioning is unsuitable for us, for multiple reasons.
+result, this approach to versioning is unsuitable for multiple reasons.
 First, the sudden appearance of a large block of new code in the master branch
-makes code review difficult and increases the
-probability of errors. Second, our projects advance at a velocity that
+makes code review difficult and issues become easier to miss. Second, our projects advance at a velocity that
 would make it extremely impractical for developers to stay isolated on their branch for
-any extended period of time. By the time they start merging their branch, the
-master will already be so different that integration will be labor-intensive
+any extended period of time. By the time they start merging, the
+master will already have become so different that integration will be labor-intensive
 and error-prone.
 
 Sometimes, in exceptional cases, we create additional branches to the master,
 but we try to make sure that they don't live long and are removed as soon as
 possible. If you haven't mastered our development process very well yet, here's
-a rule good rule of thumb: when determining if you should create a new public
+a good rule of thumb: when determining if you should create a new public
 branch, the answer is "no, no". Of course, this only applies to branches in the main Github repository. If
 for whatever reason you are comfortable working with branches in your local
 development environment, please do so. But no branches should be in the
@@ -121,8 +120,26 @@ main repository, and neither should any traces of branching(eg, commits like
 
 ### Code review
 
-We use non-blocking code logs, which are carried out post facto, after the code hit the master. In our experience, this is the best option that provides the best balance of quality, development speed and comfort for developers.
+Code review does not block the development flow,because its carried out post
+facto, after the code hits master. In our experience, this option provides
+the best balance of code quality, development speed, developer comfort.
 
-In case of blocking code logs, developers have to wait (sometimes for several days) for their code to pass through a review, and, accordingly, switch to some other work while waiting, and after getting the results of the review - to return to their previous task. If you try to minimize delays on blocking code reviews, it will lead to frequent distractions for reviewers, as they will be forced to interrupt their current work in order to watch the next commits quickly.
+Reviewing all code before it reaches production creates a bottleneck in two
+directions. While  developers wait (sometimes for
+several days) for their code to pass review, they switch to some other task,
+returning the original one only when the review is finished. On the other side,
+trying to minimize delays caused by code reviews leads to frequent
+distractions for reviewers, as they will be constantly pulled from their current
+work to review each new incoming commit.
 
-The main argument for blocking code logs is usually to reduce the probability that the problem code will get into the main branch. However, in our practice, this approach is not very effective. Firstly, due to automation we noticeably reduce the number of issues that could be detected in the code tree. Code-style breaks are blocked by printers embedded right into the depression. Regressions of basic functionality are detected by tests. Second, in our experience, we find almost no critical problems in the code tree. The typical problems we find are not quite optimal or inconsistent code, or missing some edge cases. Fixing such problems post facto does not pose any serious risks to the overall stability of the system, but at the same time allows developers to deliver their code much faster and with minimum switching.
+The main argument for reviewing code before publishing that doing so reduces the
+probability of introducing problematic code into the main branch. However, in our
+practice, this approach is ineffective. First, heavy automation heavily reduces the number of issues that could be detected in the code tree.
+The deploy flow automatically blocks unlinted code, and tests block basic code
+regressions from ever passing. Second, our developers are experienced and we
+trust that they will almost never introduce some critical problem into
+production. The typical problems we find are sub-optimal or inconsistent
+code implementations, or code that misses some edge case. Fixing such problems
+post facto does not pose any serious risk to the overall stability of the
+system, but at the same time allows developers to deliver their code much faster
+and with minimum context switching.
