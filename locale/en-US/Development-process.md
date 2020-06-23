@@ -94,7 +94,7 @@ servers and applications.
 
 It's a conventional practice in the industry to create a new branch whenever work
 begins on a large new feature. Only once the
-feature is complete is the branch is merged with
+feature is complete is the branch merged with
 master. In theory, such isolation prevents
 new code from disrupting user or developer activity. In practice, the merge typically brings an ensuing period of instability
 that lasts until the integration issues have been resolved.
@@ -120,8 +120,7 @@ main repository, and neither should any traces of branching(eg, commits like
 
 ### Code review
 
-Code review does not block the development flow,because its carried out post
-facto, after the code hits master. In our experience, this option provides
+Code review does not block the development flow, because it is carried out post facto, after the code hits  master. In our experience, this provides
 the best balance of code quality, development speed, developer comfort.
 
 Reviewing all code before it reaches production creates a bottleneck in two
@@ -129,17 +128,16 @@ directions. While  developers wait (sometimes for
 several days) for their code to pass review, they switch to some other task,
 returning the original one only when the review is finished. On the other side,
 trying to minimize delays caused by code reviews leads to frequent
-distractions for reviewers, as they will be constantly pulled from their current
+distractions for reviewers, as they are constantly pulled from their current
 work to review each new incoming commit.
 
-The main argument for reviewing code before publishing that doing so reduces the
-probability of introducing problematic code into the main branch. However, in our
-practice, this approach is ineffective. First, heavy automation heavily reduces the number of issues that could be detected in the code tree.
+The main argument for reviewing code before publishing is that doing so reduces the
+probability of introducing problematic code into the main branch. However, for our development practices, this approach would be ineffective. First, heavy automation already heavily reduces the number of issues that could be detected in the code tree.
 The deploy flow automatically blocks unlinted code, and tests block basic code
 regressions from ever passing. Second, our developers are experienced and we
-trust that they will almost never introduce some critical problem into
-production. The typical problems we find are sub-optimal or inconsistent
-code implementations, or code that misses some edge case. Fixing such problems
+trust that it is very unlikely that they would introduce some critical problem into
+production. The typical problems we find in review are sub-optimal or inconsistent
+code implementations, and code that misses some edge case. Fixing such problems
 post facto does not pose any serious risk to the overall stability of the
-system, but at the same time allows developers to deliver their code much faster
+system, and at the same time allows developers to deliver their code much faster
 and with minimum context switching.
