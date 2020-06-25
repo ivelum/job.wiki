@@ -1,7 +1,9 @@
+![](https://cdn.iwastesomuchtime.com/91320131106113.jpg)
 
-There are too many memes about meetings to count. Indeed, meetings are often a
-powerful time killer, and so have long been a joke. However, when properly
-organized, meetings can be a very useful tool and really move the work forward. 
+
+You've probably seen this picture before, or surely something similar. Indeed, meetings are often a
+powerful time waster, and they have long been source of jokes and memes. However, when properly
+organized, meetings can be a very useful tool to really move the work forward. 
 
 Below are a few simple rules for how we try to organize meetings to get the most
 out of them. Since we have a distributed team, our meetings are video 
@@ -10,9 +12,9 @@ conferences in Zoom.
 ### Rules
 
 1. Each teleconference must have an explicitly designated organizer. Their tasks
-include to setting the topic, coordinating the time, notifying all participants,
-monitoring the regulations, and, at the end of the teleconference, summarizing
-and distributing the results to all present and other interested parties;
+   include to setting the topic, coordinating the time, notifying all participants,
+   monitoring the regulations, and, at the end of the teleconference, summarizing
+   and distributing the results to all present and other interested parties;
 
 2. When announcing a meeting, the organizer announces what issues going to be
    discussed and what the expected outcome is (what decisions should be made).
@@ -47,7 +49,7 @@ representative makes their own version of too) and publishing it in the usual or
    parties. It is important to do this without delaying, ideally on the same day,
    or the next calendar (not working) day at the latest.
    A delayed summary may arrive after people have already lost context or
-   forgetten parts of what was discussed, so try to get it out as
+   forgotten parts of what was discussed, so try to get it out as
    soon as possible. A summary serves three purposes:
     - To put the outcome of the meeting in writing so that information about the decisions made is recorded, searchable, and available to all interested parties at any time;
     - to make sure that all those present have the same understanding of the
@@ -60,7 +62,7 @@ representative makes their own version of too) and publishing it in the usual or
 ***
 
 P.S. try to keep a healthy balance. In many cases, [written communication is
-preferable to oral communication](/ivelum/job/wiki/ communication). In some
+preferable to oral communication](https://github.com/ivelum/job/wiki/Communication). In some
 cases, it is the opposite. The productivity of your team and the success of a
 project depend largely on how well you communicate. If you feel that your
 written communication is starting to falter, feel free to organize a meeting. If
