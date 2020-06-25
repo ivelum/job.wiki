@@ -62,8 +62,8 @@ representative makes their own version of too) and publishing it in the usual or
 ***
 
 P.S. try to keep a healthy balance. In many cases, [written communication is
-preferable to oral communication](https://github.com/ivelum/job/wiki/Communication). In some
-cases, it is the opposite. The productivity of your team and the success of a
+preferable to oral communication](https://github.com/ivelum/job/wiki/Communication). It's just that in some
+cases, the opposite is true. The productivity of your team and the success of a
 project depend largely on how well you communicate. If you feel that your
 written communication is starting to falter, feel free to organize a meeting. If
 you feel that you can do without a teleconference, good old Slack,
