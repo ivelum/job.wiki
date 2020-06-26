@@ -43,4 +43,4 @@
 
 **[Corporate Style](https://github.com/ivelum/job/wiki/Corporate-style)**
 
-**[Something to Read](https://github.com/ivelum/job/wiki/Something-to-read)**
+**[Something to Read](https://github.com/ivelum/job/wiki/Reading-List)**
