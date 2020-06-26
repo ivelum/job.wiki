@@ -26,6 +26,6 @@ ivelum is a software company, specializing in large web development. We work on 
 We're also on [Instagram](https://www.instagram.com/ivelum_development/).
 
 
-### Working Here-??
+### What is this Wiki?
 
 This wiki collects helpful information about working with us. The table of contents is on the right, start with any topic that interests you.

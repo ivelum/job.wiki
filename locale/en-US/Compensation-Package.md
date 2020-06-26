@@ -1,7 +1,6 @@
 We want to make our compensation package as convenient, useful, and flexible as
 possible, so we offer the following options for how you can use it:
 
-
 ### Budget
 
 $1300 per year for each employee, time starts from the day you're hired. You can

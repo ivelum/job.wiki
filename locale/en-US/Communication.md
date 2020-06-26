@@ -10,7 +10,7 @@ from Jenkins about build results, and from monitoring services about bugs or
 problems on production servers. Additionally even our [reports](locale/en-US/Minimal-bureaucracy) ends up in
 Slack.
 
-### Where to start
+### Where to Start
 
 If this is your first time in our chat, we recommend you start with these channels:
 
@@ -23,7 +23,7 @@ If this is your first time in our chat, we recommend you start with these channe
   customer about these projects. We consider these channels to be necessary
   reading, as they will help you become aware of what is happening around your project.
 
-### Written communication is preferable to oral communication.
+### Written Communication is Preferable to Oral Communication.
 
 Most of our communication at work is in writing. Of course, there are
 face-to-face and
@@ -69,7 +69,7 @@ them the correspondence(or its most important details). This requires much less
 effort, and the information gets transmitted without distortion or any loss of
 detail detail.
 
-### Prefer communication in public channels
+### Prefer Communication in Public Channels
 
 Please feel free to use public chat channels for any work-related
 communication. Even if your question is addressed to only one person, as long
@@ -110,7 +110,7 @@ Please do not be shy :) Our chat room is really friendly, without sarcasm or
 ridicule. We don't have anyone who would ever call your question stupid, and we are
 really happy when people ask questions publically.
 
-### When written Communication is not Optimal
+### When Written Communication is not Optimal
 
 For all the advantages of written communication, it's not always the best
 choice. Situations arise where communication in writing would be overly lengthy,

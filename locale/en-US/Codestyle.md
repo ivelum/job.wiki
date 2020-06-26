@@ -6,7 +6,7 @@ written in a good, uniform style, it's much easier to read, and more enjoyable t
 The eyes don't have to "stumble" all over the text and the reader can quickly
 grasp the code's essence. 
 
-### English only
+### English Only
 
 The names of all file, variables, and data structures should be in English.
 Additionally, all functions, parameters, classes, methods, comments, basic
@@ -14,7 +14,7 @@ documentation, database tables and fields, commit headers, branch names,
 etc. must be strictly in English. Try to write competently. Correct any errors
 or misprints that you notice.
 
-### Think of good names
+### Think of Good Names
 
 Naming can be difficult. But that's the way it has to be :-). Whatever you name
 (a variable, a file, a commit, a section in the documentation or anything
@@ -29,7 +29,7 @@ which part of the system these "fixes" refer to nor what exactly was fixed;
 * "Fixed typo in registration page title" <- Perfect. The nature of the fix and
 the place where it was applied are immediately clear.
 
-### Follow the codestyles
+### Follow the Codestyles
 
 * Python - [PEP 8] (https://www.python.org/dev/peps/pep-0008/), our maximum
 string length is 80 characters. See also [Style corrections by David
@@ -57,7 +57,7 @@ The length of the commit header is limited to 72 characters. Longer headers are 
 
 Do not leave any commented and unused code blocks in the project. If in future you need to see how it used to be or roll back to the previous version, you have version control for that.
 
-### Observe copyrights and the NDA
+### Observe Copyrights and the NDA
 
 If you include third-party source code or components in a project, please be
 sure the license allows it.

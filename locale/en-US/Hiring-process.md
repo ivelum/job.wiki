@@ -7,7 +7,7 @@
 * If you're ready to start working full-time, then you'll start a full salary immediately.
 * You can also choose to work part time through the trial period, and switch to full-time when the trial period's over.
 
-### Offer and getting started
+### Offer and Getting Started
 
 1. After you've successfully completed all your interviews, we'll give you a job offer, and negotiate about salary and the conditions of your trial period. For part-time workers, we'll try to work out the payment structure that's most convenient for you.
 We try to meet your wishes, don't hesitate to express them.
@@ -18,7 +18,7 @@ We try to meet your wishes, don't hesitate to express them.
 
 4. You'll have access to our private repositories on Github (our main communication tool), the Slack chat, and the @ivelum.com mailbox (required to enter the chat room). Get to know your colleagues and discuss your first assignment. Welcome! :-)
 
-### First task
+### First Task
 
 For your first task we try to find something that is:
 

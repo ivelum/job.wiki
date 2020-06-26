@@ -72,7 +72,7 @@ The postmortem is written by someone from the team supporting the project, and i
   their damage if they occur.
 
 
-### Don't put off taking action
+### Don't put off Taking Action
 
 The measures to prevent similar incidents that you decide upon they must be
 implemented. This is an obvious fact, but it's ignored sometimes

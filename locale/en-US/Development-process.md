@@ -90,7 +90,7 @@ Monitoring is the most important tool for ensuring a stable operation. We
 use Sentry for error monitoring, and Datadog and AWS CloudWatch for monitoring
 servers and applications.
 
-### The Master Branch is the only Branch
+### The Master Branch is the Only Branch
 
 It's a conventional practice in the industry to create a new branch whenever work
 begins on a large new feature. Only once the
@@ -118,7 +118,7 @@ development environment, please do so. But no branches should be in the
 main repository, and neither should any traces of branching(eg, commits like
 "merge").
 
-### Code review
+### Code Review
 
 Code review does not block the development flow, because it is carried out post facto, after the code hits  master. In our experience, this provides
 the best balance of code quality, development speed, developer comfort.
