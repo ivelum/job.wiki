@@ -28,7 +28,7 @@ We only collect the best here. Only what we've read ourselves and are willing to
 * Alan Cooper. _The Inmates are Running the Asylum_
 * Jeff Raskin. _The Humane Interface: New Directions for Designing Interactive Systems_ 
 * Donald A. Norman  _The Design of Everyday Things._
-* Karl T. Ulrich. [Design: Creation of artifacts in society](http://opim.wharton.upenn.edu/~ulrich/designbook.html)
+* Karl T. Ulrich. [Design: Creation of artifacts in society](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1951106)
 * Влад В. Головач. Дизайн пользовательского интерфейса - 2: Искусство мыть слона
 Управление продуктом и проектом
 
