@@ -10,16 +10,16 @@ We only collect the best here. Only what we've read ourselves and are willing to
 
 ### Software development - technologies
 
-*Chrome DevTools
-*Ben Vinegar, Anton Kovalyov. Third-party JavaScript
-*Daniel Roy Greenfeld. Two Scoops of Django
-*Douglas Crockford. JavaScript, the Good Parts
-*Иво Ветцель, Чжан И Цзян. JavaScript Garden
-Christophe Kalenzaga. How Does a Relational Database Work?
-Martin Kleppmann. Designing Data-Intensive Applications
-Andrew Ng. Machine Learning course at Coursera
-Дмитрий Сошников. JavaScript. Ядро
-Kent Dodds. Write tests. Not too many. Mostly integration
+* Chrome DevTools
+* Ben Vinegar, Anton Kovalyov. Third-party JavaScript
+* Daniel Roy Greenfeld. Two Scoops of Django
+* Douglas Crockford. JavaScript, the Good Parts
+* Иво Ветцель, Чжан И Цзян. JavaScript Garden
+* Christophe Kalenzaga. How Does a Relational Database Work?
+* Martin Kleppmann. Designing Data-Intensive Applications
+* Andrew Ng. Machine Learning course at Coursera
+* Дмитрий Сошников. JavaScript. Ядро
+* Kent Dodds. Write tests. Not too many. Mostly integration
 
 
 
