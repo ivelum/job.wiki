@@ -1,11 +1,11 @@
 ## About Us
 
-ivelum is a software company, specializing in large web development. We work on projects with our partners in the U.S., and have our own projects as well. Some stats and facts:
+ivelum is a software company, specializing in large web development. We work on projects with our partners in the U.S. and we have our own projects as well. Some key facts:
 
-*  Founded in 2003;
-*  Currently there are 28  employees, 25 of whom are developers;
+* Founded in 2003;
+* 28 current employees, 25 of whom are developers;
 * Our projects have almost 3 million total users;
-* Our technology stack is based on Python, JavaScript, AWS;
+* Our technology stack is based on Python, JavaScript, and AWS;
 * We have a distributed team. Our employees work in the following cities:
     * Alexandrovka
     * Vilnius (office)
@@ -22,9 +22,7 @@ ivelum is a software company, specializing in large web development. We work on 
     * Ulan-Ude
     * Khabarovsk
 
-
 We're also on [Instagram](https://www.instagram.com/ivelum_development/).
-
 
 ### What is this Wiki?
 
