@@ -1,7 +1,7 @@
 
 ### Logo
 
-![](https://github.com/ivelum/job/raw/master/logo/logo.eps)
+[logo.eps (577кб)](https://github.com/ivelum/job/raw/master/logo/logo.eps)
 
 ### T-Shirts
 
