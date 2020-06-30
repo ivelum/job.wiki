@@ -5,21 +5,37 @@
 
 **[Home](https://github.com/ivelum/job/wiki/Home-EN)**
 
-**[Work hours and remote work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)**
+**How We Work**
 
-**[Annual Meetups](https://github.com/ivelum/job/wiki/Annual-meetups)**
+* [Work hours and remote work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
+
+* [Annual Meetups](https://github.com/ivelum/job/wiki/Annual-meetups)
+
+**Hiring and HR**
 
 **[Hiring Process](https://github.com/ivelum/job/wiki/Hiring-process)**
 
-**[Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-bureaucracy)**
+* [Organizational Structure](https://github.com/ivelum/job/wiki/Organizational-structure)
 
-**[Feedback](https://github.com/ivelum/job/wiki/Feedback)**
+* [Vacation and Holidays](https://github.com/ivelum/job/wiki/Vacation-and-holidays)**
 
-**[Organizational Structure](https://github.com/ivelum/job/wiki/Organizational-structure)**
+* [Offices](https://github.com/ivelum/job/wiki/Offices)**
 
-**[Vacation and Holidays](https://github.com/ivelum/job/wiki/Vacation-and-holidays)**
 
-**[Offices](https://github.com/ivelum/job/wiki/Offices)**
+**How we Develop**
+
+
+* [Tech Stack](https://github.com/ivelum/job/wiki/Tech-Stack)
+
+* [Security Requirements](https://github.com/ivelum/job/wiki/Security-requirements)
+
+
+**How We Communicate**
+
+* [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-bureaucracy)
+
+* [Feedback](https://github.com/ivelum/job/wiki/Feedback) 
+
 
 **[Compensation Package](https://github.com/ivelum/job/wiki/Compensation-Package)**
 
@@ -37,10 +53,8 @@
 
 **[Online Meetings](https://github.com/ivelum/job/wiki/Online-meetings)**
 
-**[Tech Stack](https://github.com/ivelum/job/wiki/Tech-Stack)**
+**Miscellany**
 
-**[Security Requirements](https://github.com/ivelum/job/wiki/Security-requirements)**
-
-**[Corporate Style](https://github.com/ivelum/job/wiki/Corporate-style)**
+**[Company Swag](https://github.com/ivelum/job/wiki/Company-Swag)**
 
 **[What to Read](https://github.com/ivelum/job/wiki/Reading-List)**
