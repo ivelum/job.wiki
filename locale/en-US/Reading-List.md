@@ -15,7 +15,7 @@ We only collect the best here. Only what we've read ourselves and are willing to
 * Daniel Roy Greenfeld. Two Scoops of Django
 * Douglas Crockford. JavaScript, the Good Parts
 * Иво Ветцель, Чжан И Цзян. JavaScript Garden
-* Christophe Kalenzaga. How Does a Relational Database Work?
+* Christophe Kalenzaga. [How Does a Relational Database Work?](http://coding-geek.com/how-databases-work/)
 * Martin Kleppmann. Designing Data-Intensive Applications
 * Andrew Ng. Machine Learning course at Coursera
 * Дмитрий Сошников. JavaScript. Ядро
