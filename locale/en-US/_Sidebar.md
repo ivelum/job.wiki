@@ -9,7 +9,7 @@
   <summary>How We Work
 </summary>
   
-* [Work hours and remote work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
+* [Work Hours and Remote Work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
 
 * [Annual Meetups](https://github.com/ivelum/job/wiki/Annual-meetups)
 
@@ -22,13 +22,14 @@
 
 * [Development Process](https://github.com/ivelum/job/wiki/Development-process)
 
-* [Computer for Work](https://github.com/ivelum/job/wiki/Computer-for-work)
-
 * [Tech Stack](https://github.com/ivelum/job/wiki/Tech-Stack)
+
+* [Codestyle](https://github.com/ivelum/job/wiki/Codestyle)
 
 * [Security Requirements](https://github.com/ivelum/job/wiki/Security-requirements)
 
-* [Codestyle](https://github.com/ivelum/job/wiki/Codestyle)
+* [Work Computer](https://github.com/ivelum/job/wiki/Computer-for-work)
+
 
 </details>
 
@@ -39,7 +40,7 @@
 
 * [Setting a Task](https://github.com/ivelum/job/wiki/Setting-a-Task)
 
-* [Prefer Written Communication](https://github.com/ivelum/job/wiki/Communication)
+* [Written Communication](https://github.com/ivelum/job/wiki/Communication)
 
 * [Online Meetings](https://github.com/ivelum/job/wiki/Online-meetings)
 
