@@ -51,7 +51,7 @@ We only collect the best here. Only what we've read ourselves and are willing to
 ### General Life
 
 * Richards J. Heuer, Jr., [Psychology of Intelligence Analysis](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/psychology-of-intelligence-analysis/art4.html)
-* Irwin Yalom._ Staring at the Sun. Overcoming the Terror of Death_
+* Irwin Yalom. _Staring at the Sun. Overcoming the Terror of Death_
 * Irina Hakamada. _The Tao of Life: A Master Class from a Staunch Individualist_
 * Владимир Тарасов. Технология жизни. Книга для героев
 * Nicholas Nassim Taleb. _The Black Swan_
