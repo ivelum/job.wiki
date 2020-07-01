@@ -55,7 +55,9 @@ The length of the commit header is limited to 72 characters. Longer headers are 
 
 ### Remove Dead Code
 
-Do not leave any commented and unused code blocks in the project. If in future you need to see how it used to be or roll back to the previous version, you have version control for that.
+Do not leave any commented or unused code blocks in the project. If in the
+future you need to see how the code used to be or to roll a commit back,
+you have version control for that.
 
 ### Observe Copyrights and the NDA
 
