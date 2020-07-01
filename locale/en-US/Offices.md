@@ -19,7 +19,7 @@ cyclists, we've installed a bike rack too.
 
 _**Address:** 7E Moskovsky Prospect, business center Plaza, 3rd floor, offices 315-325 (odd side). Postal code - 394026, if you want to send something by mail, specify office number 317._
 
-### Come and Visit!
+### Visit Us!
 
 If you work remotely, but would like to visit one of our offices, don't hesitate
 to ask! We will arrange accommodation for you for a week or two (at our expense) and
