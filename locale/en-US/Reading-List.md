@@ -56,4 +56,4 @@ We only collect the best here. Only what we've read ourselves and are willing to
 * Владимир Тарасов. Технология жизни. Книга для героев
 * Nicholas Nassim Taleb. _The Black Swan_
 * [Allison Kaptur. Effective Learning Strategies for Programmers](http://akaptur.com/blog/2015/10/10/effective-learning-strategies-for-programmers/)
-* Steven Pinker, Enlightenment Now: The Case for Reason, Science, Humanism, and Progress
+* Steven Pinker. _Enlightenment Now: The Case for Reason, Science, Humanism, and Progress_
