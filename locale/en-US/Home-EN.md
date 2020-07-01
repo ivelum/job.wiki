@@ -26,4 +26,4 @@ We're also on [Instagram](https://www.instagram.com/ivelum_development/).
 
 ### What is this Wiki?
 
-This wiki puts together an overview about what it's like to work with us. You'll find some practical information along with some outlines of our processes. The table of contents is on the right, start with any topic that interests you.
+This wiki provides an overview of what it's like to work with us. You'll find some practical information about things like our vacation and tech stack, along with some top-level descriptions of our development processes. The table of contents is on the right, start with any topic that interests you.
