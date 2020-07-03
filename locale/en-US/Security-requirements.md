@@ -32,10 +32,10 @@ manager yet, please start today.
 ### Do not share passwords with colleagues
 
 If you need to give a colleague access to a system, create an account with a
-temporary password that they will change as soon as they log in with it. When
+temporary password that they will change as soon as they log in. When
 possible, do not use shared logins. In exceptional cases, shared logins may be
 allowed for secondary non-critical systems that do not store important data, and
-for some reason do not allow creating a separate login for each employee.
+for some reason do not allow a separate login to be created for each employee.
 
 ### Use two-factor authentication
 
@@ -56,11 +56,11 @@ ssh-keygen -t ed25519 -C $EMAIL
 ### Non-disclosure of confidential information
 
 The detailed terms and conditions of the NDA are described in the agreement
-signed between you and the company upon being hired. We would like to draw
+that is signed between you and the company upon hiring. We would like to draw
 attention to two main points here:
 1) The code you write for your job is owned by your employer and may not be
    disclosed or used on any third-party projects without explicit permission;
-2) It is not permitted to publicly mention any projects that company is
+2) It is not permitted to publicly mention any projects that the company is
    or has participated in without explicit permission.
 
 
