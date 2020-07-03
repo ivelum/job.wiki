@@ -37,18 +37,18 @@ accommodation are not included in this category.
 
 \* if you have been assigned a computer from the company, its upgrade and
 scheduled repairs are at the company's expense, except for repairs of breakdowns
-caused by careless handling (falling, pouring liquids, etc.). The last category 
-of repair is made at your expense,but it can be compensated up to 50% within the
-compensation package.
+caused by careless handling (falls, spilled liquids, etc.). The last category 
+of repair is made at your expense, but can be compensated up to 50% (within the
+compensation package).
 
-** if you make a presentation at the conference on behalf of the company, the
+** if you make a presentation at a conference on behalf of the company, the
 company will bear all the costs associated with the conference, including
 tickets and accommodation. The report must be approved in advance by Denis
 Stebunov.
 
 ### How to apply for compensation
 
-Contact Galina Nikolaevna or Olga within 90 days of the purchase. You will need
+Contact Galina Nikolaevna or Olga within 90 days of purchase. You will need
 a scan or photo of the purchase receipt and a brief explanation of what the
 purchase was. If you live in Russia and are interested in participating in the
 [corporate DMS program from Alliance](https://github.com/ivelum/job/wiki/Программа-ДМС-в-России), please contact Olga
@@ -56,17 +56,16 @@ for information about the current rates and the entry process to the program.
 
 Three factors limit the amount of reimbursement you can get for a purchase: 1)
 how much you have left on the balance of your compensation budget; 2)the
-percentage limits on certain compensation  categories 
-(eg. 50% for travel); 3) your desire. If for whatever reason you do not want to
-spend your budget getting the most compensation possible for a purchase, you are
-free to claim a smaller amount for compensation (note - this decision cannot be
+percentage limits on certain compensation categories 
+(eg. 50% for travel); 3) your desire. If for whatever reason (eg to save the budget for something else) you want less than the full compensation possible for a purchase, you are
+free to claim a smaller amount (note - this decision cannot be
 changed later).
 
-Refunds are only paid after the service has been provided, the travel has been
-traveled, or the purchase has been delivered and accepted by the buyer. With
+Refunds are only paid after the service has been provided, the journey has been
+made, or the purchase has been delivered and accepted by the buyer. With
 regard to purchases: if you return the purchased device to the store within one
-year of receiving the compensation, or sell it, or give it as a gift or
-transfer it to a third party for use, the compensation given for it is
+year of receiving the compensation, sell it, or give or
+transfer it to a third party for use, the compensation that was given for it is
 refundable. 
 
 If the purchase is made in a currency other than USD, the refund will be
