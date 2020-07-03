@@ -23,5 +23,5 @@ _**Address:** 7E Moskovsky Prospect, business center Plaza, 3rd floor, offices 3
 
 If you work remotely, but would like to visit one of our offices, don't hesitate
 to ask! We will arrange accommodation for you for a week or two (at our expense) and
-provide you with an office space. Just let Denis Stebunov(for Vilnius) or
-Olga(for Voronezh) know that you'd like to come, preferably a little in advance.
+provide you with an office space. Just let Denis Stebunov (for Vilnius) or
+Olga Lebedeva (for Voronezh) know that you'd like to come, preferably a little in advance.
