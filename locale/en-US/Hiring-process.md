@@ -4,7 +4,7 @@
 
 **Step #2:** Trial period. Everyone does it, most of the time for two months. We're flexible about how we organize this period, and we try to offer you an option that'll be convenient for your current situation.
 
-* If you're ready to start working full-time, then you'll start a full salary immediately.
+* If you're ready to start working full-time, then you'll start at full salary immediately.
 * You can also choose to work part time through the trial period, and switch to full-time when the trial period's over.
 
 ### Offer and Getting Started
