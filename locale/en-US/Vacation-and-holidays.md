@@ -1,6 +1,6 @@
 #### How to plan your vacation
 
-1. Look at the [vacation schedule] (https://ivelum.teamplify.com/calendar/), and if possible, choose a time that does not overlap with the vacation of your teammates,This is important to ensure that the projects you are working on are not left unattended during your vacation;
+1. Look at the [vacation schedule](https://ivelum.teamplify.com/calendar/), and if possible, choose a time that does not overlap with the vacation of your teammates,This is important to ensure that the projects you are working on are not left unattended during your vacation;
 2. 2 weeks of leave or less does not require prior approval, provided that you give at least 3 weeks notice before your it begins If your vacation does not meet criteria one or two, please agree on it in advance with Alexandra Kosilova or Denis Stebunov;
 Please note that at least one of your vacations per year must be at least two weeks long;
 4. Enter the dates you have chosen into your vacation schedule. Try to plan your work so that important things do not hang out during your vacation;
