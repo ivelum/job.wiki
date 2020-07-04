@@ -1,62 +1,57 @@
-| [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/ivelum/job/wiki/Home) | [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/ivelum/job/wiki/Home-EN) |
+| [![en-US](https://github.com/ivelum/job/raw/master/assets/flag-us.png)](https://github.com/ivelum/job/wiki/Home) | [![en-US](https://github.com/ivelum/job/raw/master/assets/flag-ru.png)](https://github.com/ivelum/job/wiki/Home-RU) |
 | --- | --- |
 
-### О нас
+***
 
-* [О компании](https://github.com/ivelum/job/wiki/Home) 
 
-* [Офисы](https://github.com/ivelum/job/wiki/Офисы) 
+### About
+  
+* [About us](https://github.com/ivelum/job/wiki/Home-EN)
 
-* [Фирменный стиль](https://github.com/ivelum/job/wiki/Фирменный-стиль) 
+* [Offices](https://github.com/ivelum/job/wiki/Offices)
 
-### Как мы работаем
+* [Logo and Branding](https://github.com/ivelum/job/wiki/Logo-and-Branding)
 
-* [Процесс разработки](https://github.com/ivelum/job/wiki/Процесс-разработки) 
+### Development Process
 
-* [Постановка задач](https://github.com/ivelum/job/wiki/Постановка-задач) 
+* [Development Flow](https://github.com/ivelum/job/wiki/Development-process)
 
-* [Технологии](https://github.com/ivelum/job/wiki/Технологии) 
+* [Setting a Task](https://github.com/ivelum/job/wiki/Setting-a-Task)
 
-* [Требования по защите данных](https://github.com/ivelum/job/wiki/Требования-по-защите-данных) 
+* [Tech Stack](https://github.com/ivelum/job/wiki/Tech-Stack)
 
-* [Правила работы с исходным кодом](https://github.com/ivelum/job/wiki/Правила-работы-с-исходным-кодом) 
+* [Codestyle](https://github.com/ivelum/job/wiki/Codestyle)
 
-* [Протокол реакции на инциденты](https://github.com/ivelum/job/wiki/Протокол-реакции-на-инциденты) 
+* [Security Requirements](https://github.com/ivelum/job/wiki/Security-Requirements)
 
-### Коммуникации
+* [Incident Response Guide](https://github.com/ivelum/job/wiki/Incident-response-guide)
 
-* [Средства коммуникации](https://github.com/ivelum/job/wiki/Средства-коммуникации) 
+### Communications
 
-* [Телемосты](https://github.com/ivelum/job/wiki/Телемосты) 
+* [Written vs. Verbal](https://github.com/ivelum/job/wiki/Communication)
 
-* [Минимум бюрократии™](https://github.com/ivelum/job/wiki/Минимум-бюрократии) 
+* [Online Meetings](https://github.com/ivelum/job/wiki/Online-Meetings)
 
-* [На "ты" или на "вы"](https://github.com/ivelum/job/wiki/На-"ты"-или-на-"вы") 
+* [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-Bureaucracy)
 
-### Работа в ivelum
+### Working at ivelum
 
-* [График и удаленная работа](https://github.com/ivelum/job/wiki/График-и-удаленная-работа) 
+* [Work Hours and Remote Work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
 
-* [Как происходит прием на работу](https://github.com/ivelum/job/wiki/Как-происходит-прием-на-работу) 
+* [Hiring Process](https://github.com/ivelum/job/wiki/Hiring-process) 
 
-* [Структура команд](https://github.com/ivelum/job/wiki/Структура-команд) 
+* [Team Organization](https://github.com/ivelum/job/wiki/Team-Organization)
 
-* [Отпуск](https://github.com/ivelum/job/wiki/Отпуск) 
+* [Vacation and Holidays](https://github.com/ivelum/job/wiki/Vacation-and-Holidays)
 
-* [Рабочий компьютер](https://github.com/ivelum/job/wiki/Рабочий-компьютер) 
+* [Developer Workstations](https://github.com/ivelum/job/wiki/Developer-Workstations)
 
-* [Пакет компенсаций](https://github.com/ivelum/job/wiki/Пакет-компенсаций) 
+* [Additional Cash Compensation](https://github.com/ivelum/job/wiki/Compensation-Package)
 
-* [Программа ДМС в России](https://github.com/ivelum/job/wiki/Программа-ДМС-в-России) 
+* [Annual Meetups](https://github.com/ivelum/job/wiki/Annual-Meetups)
 
-* [Ежегодные встречи](https://github.com/ivelum/job/wiki/Ежегодные-встречи) 
+### Professional Growth
 
-* [Релокация в Литву](https://github.com/ivelum/job/wiki/Релокация-в-Литву) 
+* [Performance Reviews](https://github.com/ivelum/job/wiki/Performance-Reviews) 
 
-### Профессиональный рост
-
-* [Обратная связь для коллег](https://github.com/ivelum/job/wiki/Обратная-связь-для-коллег) 
-
-* [Обучение английскому](https://github.com/ivelum/job/wiki/Обучение-английскому) 
-
-* [Что почитать](https://github.com/ivelum/job/wiki/Что-почитать) 
+* [Reading Recommendations](https://github.com/ivelum/job/wiki/Reading-List)

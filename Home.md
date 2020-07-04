@@ -1,31 +1,38 @@
-### О компании
+### About Us
 
-ivelum - это софтверная компания. Мы специализируемся на разработке крупных веб-проектов, работаем как над проектами наших партнеров из США, так и над собственными проектами. Цифры и факты:
+ivelum is a software company, specializing in development and support of large 
+web projects. We work on projects with our partners in the U.S. and we also 
+develop [Teamplify](https://teamplify). Some key facts:
 
-* год основания компании - 2003;
-* количество сотрудников в настоящий момент - 27, из них 24 разработчика;
-* общее число зарегистрированных пользователей на наших проектах превышает 3 млн.;
-* в основе нашего [технологического стека](Технологии) - Python, JavaScript, AWS;
-* у нас распределенная команда. Наши сотрудники работают в городах:
-  * В. Александровка
-  * Вильнюс ([офис](Офисы))
-  * Воронеж ([офис](Офисы))
-  * Запорожье
-  * Киев
-  * Липецк
-  * Москва
-  * Набережные Челны
-  * Новочеркасск
-  * Ростов-на-Дону
-  * Санкт-Петербург
-  * Тюмень
-  * Улан-Удэ
-  * Хабаровск
+* Founded in 2003;
+* 27 current employees, 24 of whom are developers;
+* More than 3 million users have registered in our projects;
+* Our [technology stack](https://github.com/ivelum/job/wiki/Tech-Stack) is based
+  on Python, JavaScript, and AWS;
+* We have a distributed team. Our teammates are located at:
+    * Khabarovsk
+    * Kiev
+    * Lipetsk
+    * Moscow
+    * Naberezhnye Chelny 
+    * Novocherkassk
+    * Rostov-on-Don
+    * Saint Petersburg
+    * Tyumen
+    * Ulan-Ude
+    * V. Alexandrovka
+    * Vilnius ([office](https://github.com/ivelum/job/wiki/Offices))
+    * Voronezh ([office](https://github.com/ivelum/job/wiki/Offices))
+    * Zaporizhia
 
-А еще у нас есть [Instagram](https://www.instagram.com/ivelum_development/).
+We're also on [Instagram](https://www.instagram.com/ivelum_development/).
 
-### Работа у нас
+### What is this Wiki?
 
-Эта вики создана с целью собрать полезную информацию о работе у нас. Оглавление находится справа, начните с любой темы, которая вас интересует.
+This wiki provides an overview of what it's like to work with us. You'll find 
+some practical information about things like our vacation and tech stack, along
+with some top-level descriptions of our development processes. The table of 
+contents is on the right, start with any topic that interests you.
 
-Контакт: [job@ivelum.com](mailto:job@ivelum.com)
+If you have any questions, please feel free to email us at 
+[job@ivelum.com](mailto:job@ivelum.com).
