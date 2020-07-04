@@ -1,4 +1,4 @@
-| [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/ivelum/job/wiki/Home) | [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/ivelum/job/wiki/Home-EN) |
+| [![en-US](https://github.com/ivelum/job/raw/master/assets/flag-us.png)](https://github.com/ivelum/job/wiki/Home) | [![en-US](https://github.com/ivelum/job/raw/master/assets/flag-ru.png)](https://github.com/ivelum/job/wiki/Home-RU) |
 | --- | --- |
 
 ### О нас
