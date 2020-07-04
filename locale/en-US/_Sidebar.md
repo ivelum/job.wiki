@@ -3,77 +3,55 @@
 
 ***
 
-**[Home](https://github.com/ivelum/job/wiki/Home-EN)**
 
-<details>
-  <summary>How We Work
-</summary>
+### About
   
-* [Work Hours and Remote Work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
-
-* [Annual Meetups](https://github.com/ivelum/job/wiki/Annual-meetups)
+* [About us](https://github.com/ivelum/job/wiki/Home-EN)**
 
 * [Offices](https://github.com/ivelum/job/wiki/Offices)
-</details>
 
-<details>
-  <summary>How We Develop
-</summary>
+* [Logo and Branding](https://github.com/ivelum/job/wiki/Logo-and-Branding)
 
-* [Development Process](https://github.com/ivelum/job/wiki/Development-process)
+### Working at ivelum
+
+* [Work Hours and Remote Work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
+
+* [Hiring Process](https://github.com/ivelum/job/wiki/Hiring-process) 
+
+* [Team Organization](https://github.com/ivelum/job/wiki/Team-Organization)
+
+* [Vacation and Holidays](https://github.com/ivelum/job/wiki/Vacation-and-Holidays)
+
+* [Developer Workstations](https://github.com/ivelum/job/wiki/Developer-Workstations)
+
+* [Additional Cash Compensation](https://github.com/ivelum/job/wiki/Compensation-Package)
+
+* [Performance Reviews](https://github.com/ivelum/job/wiki/Performance-Reviews) 
+
+* [Annual Meetups](https://github.com/ivelum/job/wiki/Annual-Meetups)
+
+### Development Process
+
+* [Development Flow](https://github.com/ivelum/job/wiki/Development-process)
 
 * [Tech Stack](https://github.com/ivelum/job/wiki/Tech-Stack)
 
 * [Codestyle](https://github.com/ivelum/job/wiki/Codestyle)
 
-* [Security Requirements](https://github.com/ivelum/job/wiki/Security-requirements)
-
-* [Work Computer](https://github.com/ivelum/job/wiki/Computer-for-work)
-
-
-</details>
-
-
-<details>
-  <summary>How We Communicate
-</summary>
-
-* [Setting a Task](https://github.com/ivelum/job/wiki/Setting-a-Task)
-
-* [Written Communication](https://github.com/ivelum/job/wiki/Communication)
-
-* [Online Meetings](https://github.com/ivelum/job/wiki/Online-meetings)
-
-* [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-bureaucracy)
-
-* [Feedback](https://github.com/ivelum/job/wiki/Feedback) 
+* [Security Requirements](https://github.com/ivelum/job/wiki/Security-Requirements)
 
 * [Incident Response Guide](https://github.com/ivelum/job/wiki/Incident-response-guide)
 
+### Communications
 
+* [Written vs. Verbal](https://github.com/ivelum/job/wiki/Communication)
 
-</details>
+* [Online Meetings](https://github.com/ivelum/job/wiki/Online-Meetings)
 
+* [Setting a Task](https://github.com/ivelum/job/wiki/Setting-a-Task)
 
-<details>
-  <summary>Hiring and HR
-</summary>
+* [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-Bureaucracy)
 
-* [Hiring Process](https://github.com/ivelum/job/wiki/Hiring-process) 
+### Miscellaneous
 
-* [Team Organization](https://github.com/ivelum/job/wiki/Organizational-structure)
-
-* [Vacation and Holidays](https://github.com/ivelum/job/wiki/Vacation-and-holidays)
-
-* [Compensation Package](https://github.com/ivelum/job/wiki/Compensation-Package)
-</details>
-
-<details>
-  <summary>Miscellany
-</summary>
-
-* [Company Swag](https://github.com/ivelum/job/wiki/Company-Swag)
-
-* [What to Read](https://github.com/ivelum/job/wiki/Reading-List)
-
-</details>
+* [Reading Recommendations](https://github.com/ivelum/job/wiki/Reading-List)
