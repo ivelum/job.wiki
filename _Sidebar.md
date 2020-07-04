@@ -14,7 +14,7 @@
 
 ### Development Process
 
-* [Development Flow](https://github.com/ivelum/job/wiki/Development-process)
+* [Development Flow](https://github.com/ivelum/job/wiki/Development-Flow)
 
 * [Setting a Task](https://github.com/ivelum/job/wiki/Setting-a-Task)
 

@@ -1,21 +1,18 @@
-If you speak Russian, check out our webinar, ["How to push to prod many times a
-day and not break anything"](https://youtu.be/pt_MkFT51aA). It covers in detail many
-of the topics that are discussed only briefly below.
-
 ### Priorities
 
-Development speed and development quality are our top priorities. These two requirements
-often contradict each other, but not always. We are constantly experimenting
-and searching for solutions that will bring the optimal balance of these two
-factors. Almost everything that is listed below contributes in one way or
-another to accelerating development or improving its quality.
+Development speed and quality are our top priorities. These two requirements
+sometimes contradict each other, but not necessarily. We are constantly 
+experimenting and searching for solutions that will bring the optimal balance of 
+these two factors. Almost everything that is listed below contributes in one way 
+or another to accelerating development or improving its quality.
 
-### Development Framework
+### Development framework
 
-Our key development framework is getting competent people involved
-and letting them organize their work as they see fit. A few years ago,
-when SCRUM was at the height of fashion, we too were tempted to try it.
-We won't do that again.:-)
+Our approach is getting competent people involved and letting them organize 
+their work as they see fit. Several years ago, when SCRUM was at the height of 
+fashion, we too were tempted to try it. We won't do that again. :-) If you're 
+curious why, check out this post - 
+[On Estimates](http://github.com/stebunovd/blog/blob/master/contents/On-Estimates.md).
 
 ### Communication with the customer
 
