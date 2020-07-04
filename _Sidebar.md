@@ -15,6 +15,8 @@
 
 **[Процесс разработки](https://github.com/ivelum/job/wiki/Процесс-разработки)**
 
+**[Постановка задач](https://github.com/ivelum/job/wiki/Постановка-задач)**
+
 **[Технологии](https://github.com/ivelum/job/wiki/Технологии)**
 
 **[Требования по защите данных](https://github.com/ivelum/job/wiki/Требования-по-защите-данных)**
@@ -28,8 +30,6 @@
 **[Средства коммуникации](https://github.com/ivelum/job/wiki/Средства-коммуникации)**
 
 **[Телемосты](https://github.com/ivelum/job/wiki/Телемосты)**
-
-**[Постановка задач](https://github.com/ivelum/job/wiki/Постановка-задач)**
 
 **[Минимум бюрократии™](https://github.com/ivelum/job/wiki/Минимум-бюрократии)**
 

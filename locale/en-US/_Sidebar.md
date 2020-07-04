@@ -34,6 +34,8 @@
 
 * [Development Flow](https://github.com/ivelum/job/wiki/Development-process)
 
+* [Setting a Task](https://github.com/ivelum/job/wiki/Setting-a-Task)
+
 * [Tech Stack](https://github.com/ivelum/job/wiki/Tech-Stack)
 
 * [Codestyle](https://github.com/ivelum/job/wiki/Codestyle)
@@ -47,8 +49,6 @@
 * [Written vs. Verbal](https://github.com/ivelum/job/wiki/Communication)
 
 * [Online Meetings](https://github.com/ivelum/job/wiki/Online-Meetings)
-
-* [Setting a Task](https://github.com/ivelum/job/wiki/Setting-a-Task)
 
 * [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-Bureaucracy)
 
