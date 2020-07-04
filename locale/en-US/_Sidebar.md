@@ -12,24 +12,6 @@
 
 * [Logo and Branding](https://github.com/ivelum/job/wiki/Logo-and-Branding)
 
-### Working at ivelum
-
-* [Work Hours and Remote Work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
-
-* [Hiring Process](https://github.com/ivelum/job/wiki/Hiring-process) 
-
-* [Team Organization](https://github.com/ivelum/job/wiki/Team-Organization)
-
-* [Vacation and Holidays](https://github.com/ivelum/job/wiki/Vacation-and-Holidays)
-
-* [Developer Workstations](https://github.com/ivelum/job/wiki/Developer-Workstations)
-
-* [Additional Cash Compensation](https://github.com/ivelum/job/wiki/Compensation-Package)
-
-* [Performance Reviews](https://github.com/ivelum/job/wiki/Performance-Reviews) 
-
-* [Annual Meetups](https://github.com/ivelum/job/wiki/Annual-Meetups)
-
 ### Development Process
 
 * [Development Flow](https://github.com/ivelum/job/wiki/Development-process)
@@ -52,6 +34,24 @@
 
 * [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-Bureaucracy)
 
-### Miscellaneous
+### Working at ivelum
+
+* [Work Hours and Remote Work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
+
+* [Hiring Process](https://github.com/ivelum/job/wiki/Hiring-process) 
+
+* [Team Organization](https://github.com/ivelum/job/wiki/Team-Organization)
+
+* [Vacation and Holidays](https://github.com/ivelum/job/wiki/Vacation-and-Holidays)
+
+* [Developer Workstations](https://github.com/ivelum/job/wiki/Developer-Workstations)
+
+* [Additional Cash Compensation](https://github.com/ivelum/job/wiki/Compensation-Package)
+
+* [Annual Meetups](https://github.com/ivelum/job/wiki/Annual-Meetups)
+
+### Professional Growth
+
+* [Performance Reviews](https://github.com/ivelum/job/wiki/Performance-Reviews) 
 
 * [Reading Recommendations](https://github.com/ivelum/job/wiki/Reading-List)
