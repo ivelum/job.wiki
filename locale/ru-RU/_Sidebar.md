@@ -3,7 +3,7 @@
 
 ### О нас
 
-* [О компании](https://github.com/ivelum/job/wiki/Home) 
+* [О компании](https://github.com/ivelum/job/wiki/Home-RU) 
 
 * [Офисы](https://github.com/ivelum/job/wiki/Офисы) 
 
