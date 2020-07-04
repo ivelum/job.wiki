@@ -4,4 +4,4 @@
 
 ### T-Shirts
 
-![](https://github.com/ivelum/job/blob/assets/t-shirt-1.png)
+![](https://github.com/ivelum/job/raw/master/assets/t-shirt-1.png)
