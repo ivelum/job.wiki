@@ -1,8 +1,6 @@
 | [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/ivelum/job/wiki/Home) | [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/ivelum/job/wiki/Home-EN) |
 | --- | --- |
 
-* *
-
 ### О нас
 
 * [О компании](https://github.com/ivelum/job/wiki/Home) 
