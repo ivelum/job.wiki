@@ -47,5 +47,4 @@ explicitly saying "how" run into two main dangers:
    will only demotivate them. These self-directed people bring the greatest
    benefit to a project. You should be interested in finding them and
    giving them room to work comfortably. Besides, being able to truly
-   influence a product is a far cooler perk than any amount of snacks
-   and cookies.
+   influence a product is one of the coolest perks people can get on their job.

@@ -20,11 +20,11 @@
 
 * [Tech Stack](https://github.com/ivelum/job/wiki/Tech-Stack)
 
-* [Codestyle](https://github.com/ivelum/job/wiki/Codestyle)
+* [Working with Source Code](https://github.com/ivelum/job/wiki/Working-with-Source-Code)
 
 * [Security Requirements](https://github.com/ivelum/job/wiki/Security-Requirements)
 
-* [Incident Response Guide](https://github.com/ivelum/job/wiki/Incident-response-guide)
+* [Incident Response Guide](https://github.com/ivelum/job/wiki/Incident-Response-Guide)
 
 ### Communications
 

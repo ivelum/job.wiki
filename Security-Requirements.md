@@ -13,7 +13,7 @@ of them:
 3) If you sell, give away, or dispose of a device previously used for work,
    completely erase all the data from the device, and do so in a way that prevents
    it from being recovered;
-4) The hard drives of your laptops should be encrypted so their contents won't
+4) The hard drives of your laptops must be encrypted so their contents won't
    be compromised if a device is lost or stolen.
 
 ### Use password managers

@@ -10,14 +10,17 @@
 
 ### Web Projects on Python
 
-* The main stack is Python 3.8, Django 3.0, and Celery 
+* Core technologies - Python 3.8, Django 3.0, and Celery 
 * API - GraphQL or REST
 * Favorite template engine - Jinja2
-* Databases - Postgres or MySQL (in production - RDS or Aurora), Redis (in production - ElastiCache), S3
+* Storage - Postgres or MySQL (in production - RDS or Aurora), Redis (in 
+  production - ElastiCache), S3
 * Frontend - React.js, Babel (ES2019), Webpack, SASS, CSS modules
-* Testing and codestyle - py.test, Selenium + Headless Chrome, Mocha, Flake8, ESLint + Airbnb config
+* Testing and codestyle - py.test, Selenium + Headless Chrome, Mocha, Flake8, 
+  ESLint + Airbnb config
 * Deployment - Docker images based on Debian or Alpine (Docker Compose for local
-  images, AWS and ECS for production), CloudFormation, uWSGI, Fluentd, Datadog, Jenkins
+  environment, AWS and ECS for production), CloudFormation, uWSGI, Fluentd, 
+  Datadog, Jenkins
 
 ### Supported Browsers
 

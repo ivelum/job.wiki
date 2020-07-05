@@ -22,7 +22,7 @@ else), try to make the name as clear and easy to read as possible. All things
 being equal, concise names are better than long names, but brevity should not come
 at the expense of clarity and readability. 
 
-Take, for example, these two commit headers:
+Take, for example, these two commit messages:
 
 * "Small fixes" <- Not good. What is the essence of the commit? It is not clear
 which part of the system these "fixes" refer to, nor what exactly was fixed;
@@ -43,15 +43,29 @@ automatically check the code file.
 
 ### Write a Readme
 
-A new developer who connects to your project should be able to figure out for himself what this project does in general and how he can connect to it. If the project has a public API, describe how to use it, at least the most important parts.
+A new developer who connects to your project should be able to figure out for 
+himself what this project does in general and how to contribute. If the project 
+has a public API, describe how to use it, at least the most important parts.
 
 ### Version Control
 
-1. Keep all your work on the project in the repository. Documentation, wikis, server settings, auxiliary scripts, and utilities are much more convenient when all this is gathered in one place and versioned.
-2. Do not store any extras, and avoid duplication. Do not include anything in your repo that can be obtained from other sources. For example, you should not include compiled files, because they can be obtained by compiling from source. Do not include third party libraries, use pip, nuget, npm, bower, composer, ...
-3. Commit atomically and with commented headers. This is a key principle to ensure that the project history is easily readable, and it facilitates the code review. Each commit must contain one logical change in the project, such as the implementation of a feature, or a bug fix. The commit's title should be brief but clear about what it does (see "Think of Good Names" above).
-The length of the commit header is limited to 72 characters. Longer headers are truncated by GitHub when viewing the history.
-5. Use rebase instead of merge whenever possible. This also improves the readability of the history.
+1. Keep all your work on the project in the repository. Documentation, wikis, 
+   server settings, deployment scripts, and utilities are much more convenient 
+   when all this is gathered in one place and versioned.
+2. Avoid duplication. Do not include anything in your repo that can be obtained 
+   from other sources. For example, you should not include compiled files, 
+   because they can be obtained by compiling from source. Do not include third 
+   party libraries, use package managers, such as pip, npm, etc.
+3. Commit atomically and with descriptive messages. This is a key principle to
+   ensure that the project history is easily readable, and it facilitates the
+   code review. Each commit must contain one logical change in the project, 
+   such as the implementation of a feature, or a bug fix. The commit's title
+   should be brief but clear about what it does (see "Think of Good Names"
+   above). 
+4. The length of the commit title must be limited at 72 characters. Longer
+   titles are truncated by GitHub when viewing the history.
+5. Use rebase instead of merge whenever possible. This also improves the
+   readability of the history.
 
 ### Remove Dead Code
 
@@ -59,11 +73,10 @@ Do not leave any commented or unused code blocks in the project. If in the
 future you need to see an older version of the code, or to roll a commit back,
 you have version control for that.
 
-### Observe Copyrights and the NDA
+### Respect Copyrights and the NDA
 
 If you include third-party source code or components in a project, please be
 sure the license allows it.
 
 Also, the code that you write for your work is owned by your employer, and may
 not be disclosed or used in third party projects without explicit permission.
-
