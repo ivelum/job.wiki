@@ -16,7 +16,7 @@ of them:
 4) The hard drives of your laptops must be encrypted so their contents won't
    be compromised if a device is lost or stolen.
 
-### Use password managers
+### Use Password Managers
 
 Passwords that meet the following criteria are considered secure:
 1) Length of 12 characters or more;
@@ -29,7 +29,7 @@ it is the only realistic way to follow the guidelines above. LastPass, 1Password
 Bitwarden are all examples. If you haven't started using a password
 manager yet, please start today.
 
-### Do not share passwords with colleagues
+### Do not Share Passwords with Colleagues
 
 If you need to give a colleague access to a system, create an account with a
 temporary password that they will change as soon as they log in. When
@@ -37,11 +37,11 @@ possible, do not use shared logins. In exceptional cases, shared logins may be
 allowed for secondary non-critical systems that do not store important data, and
 for some reason do not allow a separate login to be created for each employee.
 
-### Use two-factor authentication
+### Use Two-factor Authentication
 
 We urge you to enable 2fa on all systems that support it.
 
-### Requirements for SSH keys
+### Requirements for SSH Keys
 
 1) Each key must be signed with the owner's email address. Anonymous or
    unidentifiable keys are deleted from the servers without warning;
@@ -53,7 +53,7 @@ ssh-keygen -t ed25519 -C $EMAIL
 ```
 
 
-### Non-disclosure of confidential information
+### Non-disclosure of Confidential Information
 
 The detailed terms and conditions of the NDA are described in the agreement
 that is signed between you and the company upon hiring. We would like to draw
