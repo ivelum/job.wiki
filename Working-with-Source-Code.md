@@ -16,7 +16,7 @@ or misprints that you notice.
 
 ### Think of Good Names
 
-Naming can be difficult. But that's the way it has to be :-). Whatever you name
+Naming can be difficult. But that's the way it has to be :). Whatever you name
 (a variable, a file, a commit, a section in the documentation, or anything
 else), try to make the name as clear and easy to read as possible. All things
 being equal, concise names are better than long names, but brevity should not come

@@ -33,7 +33,7 @@ option that'll be convenient for your current situation:
 
 4. You'll have access to our private repositories on Github, the Slack chat, and 
    the @ivelum.com mailbox. Get to know your colleagues and discuss your first 
-   assignment. Welcome! :-)
+   assignment. Welcome! :)
 
 ### First Task
 

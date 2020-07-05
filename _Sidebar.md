@@ -28,7 +28,7 @@
 
 ### Communications
 
-* [Written vs. Verbal](https://github.com/ivelum/job/wiki/Communication)
+* [Communication Ways](https://github.com/ivelum/job/wiki/Communication-Ways)
 
 * [Online Meetings](https://github.com/ivelum/job/wiki/Online-Meetings)
 

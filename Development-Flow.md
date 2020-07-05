@@ -10,7 +10,7 @@ or another to accelerating development or improving its quality.
 
 Our approach is getting competent people involved and letting them organize 
 their work as they see fit. Several years ago, when SCRUM was at the height of 
-fashion, we too were tempted to try it. We won't do that again. :-) If you're 
+fashion, we too were tempted to try it. We won't do that again. :) If you're 
 curious why, check out this post - 
 [On Estimates](http://github.com/stebunovd/blog/blob/master/contents/On-Estimates.md).
 
