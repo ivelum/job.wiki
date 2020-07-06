@@ -3,22 +3,23 @@ important in the case of software development. Programming is such a vast
 field, and technology develops at such a rapid pace, that even just staying
 current requires a programmer to learn constantly.
 Here are some key components of how we try to foster an environment that
-supports ongoing learning. 
+supports ongoing learning.
 
 ### Culture of Innovation
 
 The best conditions for learning arise when one's learning interests are given a
-place where one can test how the theories they learned work in practice. 
-It's also critical to have a learning environment that supports experimentation
-and encourages innovation. This is the culture we try to support at ivelum. If you're interested in trying out some new technology or approach, just let us know. It's likely that an opportunity to experiment will soon arise.
+place where one can test how the theories they learned work in practice. It's
+also critical to have a learning environment that supports experimentation and
+encourages innovation. This is the culture we try to support at ivelum. If
+you're interested in trying out some new technology or approach, just let us
+know. It's likely that an opportunity to experiment will soon arise.
 
 ### Mentorship
 
 When new developers join us, or when a developer switches projects, we have a
 practice of giving them a dedicated mentor, someone who will help them get
-acquainted with the new project and its particular technology and approaches. In
-the absence of a specially appointed mentor, the role is played by the team 
-lead.  
+acquainted with the new project and its particular technology and approaches. If
+there is not a specially-appointed mentor, the role is played by the team lead.  
 
 ### Pair Programming
 
