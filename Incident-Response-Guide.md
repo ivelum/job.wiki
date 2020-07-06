@@ -39,7 +39,7 @@ people closest to the project. Here is the order of action:
    is not critical and its resolution can wait;
 5. If the incident was a serious one, and included a long interruption of work
    on production, data loss, or any other noticeable loss for the client
-   (including reputational), then inform the client that he will receive a
+   (including reputational), then inform the client that they will receive a
    detailed postmortem on the incident on the next business day. 
 
 IMPORTANT: even if the case seems obvious to you, do not rush to provide a
@@ -56,7 +56,7 @@ team.
 ### Postmortem
 
 The postmortem is written by someone from the team supporting the project, and
-it must be checked and approved by the team's lead. The report must answer the
+it must be checked and approved by the team lead. The report must answer the
 following questions:
 
 - **What happened?** This part describes the sequence of events that led to the
@@ -72,7 +72,7 @@ following questions:
 
 - **What caused the problem?** This is where we analyze the conditions that gave
   way to the problem. There may have been a variety of contributing factors: the
-  code logic, the system architecture, a deffieciency in the dev process or code
+  code logic, the system architecture, a deficiency in the dev process or code
   delivery, the choice of unreliable third-party services, the human factor,
   etc.
 
