@@ -31,7 +31,7 @@ video conferences in Zoom.
      under discussion;
    - if necessary, agreeing on a convenient time for all participants on our
      side. The customer should not have to coordinate with each individual. It
-     should be enough for him to communicate with only one of us;
+     should be enough for them to communicate with only one of us;
    - making the necessary summary at the end of the meeting, (even if the client
      makes their own summary too) and publishing it in the usual manner;
 
@@ -70,9 +70,9 @@ video conferences in Zoom.
 
 P.S. try to keep a healthy balance. In many cases,
 [written communication is preferable](https://github.com/ivelum/job/wiki/Communication-Means#written-communication-is-the-default).
-It's just happens that the opposite is sometimes true. The productivity of your
+It just happens that the opposite is sometimes true. The productivity of your
 team and the success of a project depend largely on how well you communicate.
 If you feel that your written communication is starting to falter, feel free to
 organize a meeting. If you feel that you can do without a meeting, good old
-Slack, task tracker or e-mail is always at your service.
+Slack, task tracker, or e-mail is always at your service.
 
