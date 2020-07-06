@@ -1,4 +1,4 @@
-![](https://cdn.iwastesomuchtime.com/91320131106113.jpg)
+![](https://https://raw.githubusercontent.com/ivelum/job/master/assets/meetings-en.jpeg)
 
 
 You've probably seen this picture before, or surely something similar. Indeed, meetings are often a
