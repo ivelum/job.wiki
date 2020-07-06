@@ -38,7 +38,7 @@
 
 * [Work Hours and Remote Work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
 
-* [Hiring Process](https://github.com/ivelum/job/wiki/Hiring-process) 
+* [Hiring Process](https://github.com/ivelum/job/wiki/Hiring-Process) 
 
 * [Team Organization](https://github.com/ivelum/job/wiki/Team-Organization)
 
@@ -46,7 +46,7 @@
 
 * [Developer Workstations](https://github.com/ivelum/job/wiki/Developer-Workstations)
 
-* [Additional Cash Compensation](https://github.com/ivelum/job/wiki/Compensation-Package)
+* [Additional Cash Compensation](https://github.com/ivelum/job/wiki/Additional-Cash-Compensation)
 
 * [Annual Meetups](https://github.com/ivelum/job/wiki/Annual-Meetups)
 
