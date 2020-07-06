@@ -12,7 +12,7 @@ place where one can test how the theories they learned work in practice. It's
 also critical to have a learning environment that supports experimentation and
 encourages innovation. This is the culture we try to support at ivelum. If
 you're interested in trying out some new technology or approach, just let us
-know. It's likely that an opportunity to experiment will soon arise.
+know. It's likely we'll be able to find you a good opportunity to experiment.
 
 ### Mentorship
 
