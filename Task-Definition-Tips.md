@@ -35,8 +35,8 @@ explicitly saying "how" run into two main dangers:
    assuming all responsibility for the result. If it turns out that
    the method proposed by the setter wasn't the best and as a result the goal
    was partially or completely unachieved, then the executor will claim no
-   responsibility. After all, he only acted according to the instructions given
-   him. In an area as difficult as software development, this method is extremely
+   responsibility. After all, they only acted according to the instructions given to
+   them. In an area as difficult as software development, this method is extremely
    inefficient. The one who works on a problem, who possesses the most
    information about this problem, and who is most aware of all of its nuances and
    restrictions, is the one who is most capable of solving it.
