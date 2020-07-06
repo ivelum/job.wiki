@@ -16,9 +16,9 @@
 
 * [Development Flow](https://github.com/ivelum/job/wiki/Development-Flow)
 
-* [Setting a Task](https://github.com/ivelum/job/wiki/Setting-a-Task)
+* [Task definition Tips](https://github.com/ivelum/job/wiki/Task-definition-Tips)
 
-* [Tech Stack](https://github.com/ivelum/job/wiki/Tech-Stack)
+* [Technologies](https://github.com/ivelum/job/wiki/Technologies)
 
 * [Working with Source Code](https://github.com/ivelum/job/wiki/Working-with-Source-Code)
 
@@ -28,9 +28,9 @@
 
 ### Communications
 
-* [Communication Ways](https://github.com/ivelum/job/wiki/Communication-Ways)
+* [Communication Means](https://github.com/ivelum/job/wiki/Communication-Means)
 
-* [Online Meetings](https://github.com/ivelum/job/wiki/Online-Meetings)
+* [Meeting Guide](https://github.com/ivelum/job/wiki/Meeting-Guide)
 
 * [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-Bureaucracy)
 
