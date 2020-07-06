@@ -44,7 +44,7 @@ automatically check the code file.
 ### Write a Readme
 
 A new developer who connects to your project should be able to figure out for 
-himself what this project does in general and how to contribute. If the project 
+themselves what this project does in general and how to contribute. If the project 
 has a public API, describe how to use it, at least the most important parts.
 
 ### Version Control
