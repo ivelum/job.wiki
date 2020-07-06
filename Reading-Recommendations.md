@@ -27,12 +27,12 @@ to recommend to others.
 
 * Alan Cooper. _The Inmates are Running the Asylum_
 * Jeff Raskin. _The Humane Interface: New Directions for Designing Interactive Systems_ 
-* Donald A. Norman  _The Design of Everyday Things._
+* Donald A. Norman.  _The Design of Everyday Things._
 * Karl T. Ulrich. [Design: Creation of artifacts in society](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1951106)
 
 ### Product and Project Management
 
-* Tom Demarco and Timothy Lister *
+* Tom Demarco and Timothy Lister:
   - Peopleware. Productive Projects and Teams.
   - Adrenaline Junkies and Template Zombies
 * Basecamp:
@@ -48,7 +48,7 @@ to recommend to others.
 
 ### Lifestyle
 
-* Richards J. Heuer, Jr., [Psychology of Intelligence Analysis](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/psychology-of-intelligence-analysis/art4.html)
+* Richards J. Heuer, Jr. [Psychology of Intelligence Analysis](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/psychology-of-intelligence-analysis/art4.html)
 * Irwin Yalom. _Staring at the Sun. Overcoming the Terror of Death_
 * Irina Hakamada. _The Tao of Life: A Master Class from a Staunch Individualist_
 * Nicholas Nassim Taleb. _The Black Swan_
