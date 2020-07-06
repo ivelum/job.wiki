@@ -4,7 +4,7 @@ to follow these principles. In our experience, failure to follow these basic
 guidelines is one of the most common reasons for misunderstandings
 and wasted effort in a project.
 
-### Make Sure You Tell Us "why".
+### Make Sure You Tell Us "why"
 
 Why has this task been set? What goals do you want to achieve with its
 completion? In the work process, we have to make a huge number of
@@ -21,7 +21,7 @@ anything good. When you set a task, make sure that you clearly describe the
 behind it. Do not start a task if the goals are not clear. Ask questions.
 
 
-### Don't Get Carried Away with Describing "How."
+### Don't Get Carried Away with Describing "How"
 
 Let the task doer find the best way to do the task. Make sure that you have clearly
 outlined the "what" you want to do and the "why" of it (see previous paragraph),
