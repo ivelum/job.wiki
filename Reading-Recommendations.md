@@ -33,12 +33,12 @@ to recommend to others.
 ### Product and Project Management
 
 * Tom Demarco and Timothy Lister:
-  - Peopleware. Productive Projects and Teams.
-  - Adrenaline Junkies and Template Zombies
+  - _Peopleware. Productive Projects and Teams._
+  - _Adrenaline Junkies and Template Zombies_
 * Basecamp:
   - [Getting Real](https://basecamp.com/gettingreal)
-  - Rework
-  - Remote: Office not Required.
+  - _Rework_
+  - _Remote: Office not Required._
 * Frederick Brooks. _The Mythical Man-Month._
 * Andrew S. Grove. _High Output Management_
 * Eric Ries. _The Lean Startup._

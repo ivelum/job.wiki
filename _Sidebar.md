@@ -6,7 +6,7 @@
 
 ### About
   
-* [About us](https://github.com/ivelum/job/wiki/Home)
+* [About Us](https://github.com/ivelum/job/wiki/Home)
 
 * [Offices](https://github.com/ivelum/job/wiki/Offices)
 
