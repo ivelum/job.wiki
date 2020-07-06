@@ -42,7 +42,7 @@ explicitly saying "how" run into two main dangers:
    restrictions, is the one who is most capable of solving it.
 
 2) Secondly, restricting someone's ability to find a solution on their own, 
-   especially someone is not afraid of responsibility and who can think
+   especially someone who's not afraid of responsibility and who can think
    ─and loves to think─ with their own head, 
    will only demotivate them. These self-directed people bring the greatest
    benefit to a project. You should be interested in finding them and
