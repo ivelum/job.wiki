@@ -26,7 +26,7 @@ problems whenever they do arise.
 
 In communicating with the customer, we try to keep our work as transparent as
 possible and demonstrate results frequently. In return for our openness, we ask
-that our customers don't require time estimates from us, whenever possible.Estimates have
+that our customers don't require time estimates from us, whenever possible. Estimates have
 a negative impact on the development process; they slow it down and create
 distorted ideas about the reality among project participants. If a deadline is to be
 met, we try to follow this approach, [Fix Time and Budget, Flex Scope](https://gettingreal.37signals.com/ch02_Fix_Time_and_Budget_Flex_Scope.php).
@@ -54,7 +54,7 @@ platform's features.
 ### Automated server setup
 
 We aim for "ubiquitous automation". We are guided by the maxim "nothing manual
-on the server". Everything involved with how servers are setup and
+on the server". Everything involved with how servers are set up and
 how code gets pushed to production is fully automated. We also require automatic
 backups of any valuable data that may be stored on our servers.
 Thanks to this policy, combined with our use of cloud hosting,
@@ -80,7 +80,7 @@ times a day - and we do so constantly.
 
 Well-configured layout scripts are very helpful tools for achieving Zero
 Downtime, but there are still some things that developers need to keep an eye on,
-in particular with how they approach to database migration. Here
+in particular, how they approach database migration. Here
 is a recommended article about how to migrate a production database without
 downtime:
 
@@ -88,7 +88,7 @@ downtime:
 
 ### Monitoring
 
-Monitoring is the essential part for ensuring a stable operation. We use Sentry
+Monitoring is an essential part for ensuring a stable operation. We use Sentry
 for error reporting, and Datadog and AWS CloudWatch for monitoring servers and 
 applications.
 
@@ -122,7 +122,7 @@ branching (eg, "merge" commits).
 ### Code Review
 
 Our code review is asynchronous and does not block the development flow, 
-because it is carried out post facto, after the code hits  master. In our 
+because it is carried out post facto, after the code hits master. In our 
 experience, this provides the best balance of code quality, development speed, 
 and developer comfort.
 
@@ -144,4 +144,4 @@ some critical problem into production. The typical problems we find in review
 are sub-optimal or inconsistent code implementations, and code that misses some 
 edge cases. Fixing such problems post facto does not pose any serious risk to 
 the overall stability of the system, and at the same time allows developers to
-deliver their code much faster and with minimum context switching.
+deliver their code much faster and with minimal context switching.
