@@ -54,4 +54,4 @@
 
 * [Performance Reviews](https://github.com/ivelum/job/wiki/Performance-Reviews) 
 
-* [Reading Recommendations](https://github.com/ivelum/job/wiki/Reading-List)
+* [Reading Recommendations](https://github.com/ivelum/job/wiki/Reading-Recommendations)

@@ -1,27 +1,27 @@
-We only collect the best here. Only what we've read ourselves and are willing to recommend to others.
+We only collect the best here. Only what we've read ourselves and are willing
+to recommend to others.
 
 ### Software development - general
 
-* Andrew Hunt, David Thomas... * _The Pragmatic Programmer: From Journeyman to Master_
-* Harold Abelson, Gerald Jay Sussman, Julie Sussman. _Structure and Interpretation of Computer Programs (SICP)_
-* Eric Freemen, Elizabeth Freemen. _Design Patterns_
-* Robert Glass. _Facts and fallacies of Software Engineering_
-* Joel Spolsky. _More Joel on Software_
+- Andrew Hunt, David Thomas. _The Pragmatic Programmer: From Journeyman to 
+  Master_
+- Harold Abelson, Gerald Jay Sussman, Julie Sussman. _Structure and
+  Interpretation of Computer Programs (SICP)_
+- Eric Freemen, Elizabeth Freemen. _Design Patterns_
+- Robert Glass. _Facts and fallacies of Software Engineering_
+- Joel Spolsky. _More Joel on Software_
 
 ### Software development - technologies
 
-* Chrome DevTools
-* Ben Vinegar, Anton Kovalyov. Third-party JavaScript
-* Daniel Roy Greenfeld. Two Scoops of Django
-* Douglas Crockford. JavaScript, the Good Parts
-* Иво Ветцель, Чжан И Цзян. JavaScript Garden
+* [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools)
+* Ben Vinegar, Anton Kovalyov. _Third-party JavaScript_
+* Daniel Roy Greenfeld. _Two Scoops of Django_
+* Douglas Crockford. _JavaScript, the Good Parts_
+* Ivo Wetzel, Zhang Yi Jiang. [JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/)
 * Christophe Kalenzaga. [How Does a Relational Database Work?](http://coding-geek.com/how-databases-work/)
-* Martin Kleppmann. Designing Data-Intensive Applications
-* Andrew Ng. Machine Learning course at Coursera
-* Дмитрий Сошников. JavaScript. Ядро
-* Kent Dodds. Write tests. Not too many. Mostly integration
-
-
+* Martin Kleppmann. [Designing Data-Intensive Applications](http://dataintensive.net/)
+* Andrew Ng. [Machine Learning course at Coursera](https://www.coursera.org/learn/machine-learning)
+* Kent Dodds. [Write tests. Not too many. Mostly integration](https://kentcdodds.com/blog/write-tests)
 
 ### Interface
 
@@ -29,16 +29,14 @@ We only collect the best here. Only what we've read ourselves and are willing to
 * Jeff Raskin. _The Humane Interface: New Directions for Designing Interactive Systems_ 
 * Donald A. Norman  _The Design of Everyday Things._
 * Karl T. Ulrich. [Design: Creation of artifacts in society](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1951106)
-* Влад В. Головач. Дизайн пользовательского интерфейса - 2: Искусство мыть слона
-Управление продуктом и проектом
 
-### Product and project management
+### Product and Project Management
 
 * Tom Demarco and Timothy Lister *
   - Peopleware. Productive Projects and Teams.
   - Adrenaline Junkies and Template Zombies
 * Basecamp:
-  - [Getting Real](http://gettingreal.37signals.com)
+  - [Getting Real](https://basecamp.com/gettingreal)
   - Rework
   - Remote: Office not Required.
 * Frederick Brooks. _The Mythical Man-Month._
@@ -46,14 +44,13 @@ We only collect the best here. Only what we've read ourselves and are willing to
 * Eric Ries. _The Lean Startup._
 * Marty Cagan. _Inspired: How to Create Tech Products Customers Love, 2nd Edition_
 * Gavin Kennedy. _Everything’s Negotiable_
-* Nicollo Machiavelli. * The Prince
+* Nicollo Machiavelli. _The Prince_
 
-### General Life
+### Lifestyle
 
 * Richards J. Heuer, Jr., [Psychology of Intelligence Analysis](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/psychology-of-intelligence-analysis/art4.html)
 * Irwin Yalom. _Staring at the Sun. Overcoming the Terror of Death_
 * Irina Hakamada. _The Tao of Life: A Master Class from a Staunch Individualist_
-* Владимир Тарасов. Технология жизни. Книга для героев
 * Nicholas Nassim Taleb. _The Black Swan_
 * [Allison Kaptur. Effective Learning Strategies for Programmers](http://akaptur.com/blog/2015/10/10/effective-learning-strategies-for-programmers/)
 * Steven Pinker. _Enlightenment Now: The Case for Reason, Science, Humanism, and Progress_
