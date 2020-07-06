@@ -9,7 +9,7 @@ develop [Teamplify](https://teamplify). Some key facts:
 * More than 3 million users have registered in our projects;
 * Our [technology stack](https://github.com/ivelum/job/wiki/Tech-Stack) is based
   on Python, JavaScript, and AWS;
-* We have a distributed team. Our teammates are located at:
+* We have a distributed team. Our teammates are located in:
     * Khabarovsk
     * Kiev
     * Lipetsk
