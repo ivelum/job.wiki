@@ -4,7 +4,7 @@ to follow these principles. In our experience, failure to follow these basic
 guidelines is one of the most common reasons for misunderstandings
 and wasted effort in a project.
 
-### Make Sure You Tell Us "why"
+### Make Sure You Tell Us "Why"
 
 Why has this task been set? What goals do you want to achieve with its
 completion? In the work process, we have to make a huge number of
