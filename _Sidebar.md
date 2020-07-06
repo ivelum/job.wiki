@@ -16,7 +16,7 @@
 
 * [Development Flow](https://github.com/ivelum/job/wiki/Development-Flow)
 
-* [Task definition Tips](https://github.com/ivelum/job/wiki/Task-definition-Tips)
+* [Task Definition Tips](https://github.com/ivelum/job/wiki/Task-Definition-Tips)
 
 * [Technologies](https://github.com/ivelum/job/wiki/Technologies)
 
