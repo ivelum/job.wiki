@@ -54,4 +54,6 @@
 
 * [Performance Reviews](https://github.com/ivelum/job/wiki/Performance-Reviews) 
 
+* [Continuing Education](https://github.com/ivelum/job/wiki/Continuing-Education)
+
 * [Reading Recommendations](https://github.com/ivelum/job/wiki/Reading-Recommendations)
