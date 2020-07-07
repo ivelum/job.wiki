@@ -26,19 +26,20 @@ problems whenever they do arise.
 
 In communicating with the customer, we try to keep our work as transparent as
 possible and demonstrate results frequently. In return for our openness, we ask
-that our customers don't require time estimates from us, whenever possible. Estimates have
-a negative impact on the development process; they slow it down and create
-distorted ideas about the reality among project participants. If a deadline is to be
-met, we try to follow this approach, [Fix Time and Budget, Flex Scope](https://gettingreal.37signals.com/ch02_Fix_Time_and_Budget_Flex_Scope.php).
+that our customers don't require time estimates from us, whenever possible.
+Estimates have a negative impact on the development process; they slow it down
+and create distorted ideas about the reality among project participants. If a
+deadline is to be met, we try to follow this approach,
+[Fix Time and Budget, Flex Scope](https://basecamp.com/gettingreal/02.4-fix-time-and-budget-flex-scope).
 
 ### Testing
 
 We don't have any dedicated testers. We used to have them, but gradually came to
-a point where it became faster and more efficient to have developers be responsible for testing their own
-code. Naturally, we actively rely on 
-automated testing. Recommended reading:
-- [Write tests. Not too many. Mostly integration.](https://kentcdodds.com/blog/write-tests)
+a point where it became faster and more efficient to have developers be
+responsible for testing their own code. Naturally, we actively rely on automated
+testing. Recommended reading:
 - [How Google tests software](https://www.google.com/search?q=how+google+tests+software)
+- [Write tests. Not too many. Mostly integration.](https://kentcdodds.com/blog/write-tests)
 
 ### GitHub
 
@@ -78,11 +79,10 @@ Our deploy scripts are carefully configured to achieve Zero Downtime deploys.
 It allows us to push code to production frequently - several or even dozens of
 times a day - and we do so constantly.
 
-Well-configured layout scripts are very helpful tools for achieving Zero
-Downtime, but there are still some things that developers need to keep an eye on,
-in particular, how they approach database migration. Here
-is a recommended article about how to migrate a production database without
-downtime:
+Well-configured layout scripts are very helpful tools for achieving Zero 
+Downtime, but there are still some things that developers need to keep an eye
+on, in particular, how they approach database migration. Here is a recommended
+article about how to migrate a production database without downtime:
 
 - [How We Release So Frequently](https://sbg.technology/2016/02/02/how-we-release-so-frequently/)
 
@@ -94,11 +94,12 @@ applications.
 
 ### No Branches
 
-It's a conventional practice in the industry to create a new branch whenever work
-begins on a large new feature. Only once the feature is complete is the branch
-merged with master. In theory, such isolation prevents new code from disrupting
-user or developer activity. In practice, the merge typically brings an ensuing
-period of instability that lasts until the integration issues have been resolved.
+It's a conventional practice in the industry to create a new branch whenever
+work begins on a large new feature. Only once the feature is complete is the
+branch merged with master. In theory, such isolation prevents new code from
+disrupting user or developer activity. In practice, the merge typically brings
+an ensuing period of instability that lasts until the integration issues have
+been resolved.
 
 However, we deploy continuously and release several times a day. As a result, 
 the multi-branch approach to versioning is not a viable approach for us, for 
@@ -133,15 +134,15 @@ when the review is finished. On the other side, trying to minimize delays caused
 by code reviews leads to frequent distractions for reviewers, as they are 
 constantly pulled from their current work to review each new incoming commit.
 
-The main argument for reviewing code before publishing is that doing so reduces the
-probability of introducing problematic code into the main branch. However, for
-our development practices, this approach would be ineffective. First, automated 
-testing already heavily reduces the number of issues that could be detected
-in the code tree. The deploy flow automatically blocks unlinted code, and tests
-block many code regressions from ever passing. Second, our developers test their
-code themselves and we trust that it is very unlikely that they would introduce 
-some critical problem into production. The typical problems we find in review 
-are sub-optimal or inconsistent code implementations, and code that misses some 
-edge cases. Fixing such problems post facto does not pose any serious risk to 
-the overall stability of the system, and at the same time allows developers to
-deliver their code much faster and with minimal context switching.
+The main argument for reviewing code before publishing is that doing so reduces
+the probability of introducing problematic code into the main branch. However,
+for our development practices, this approach would be ineffective. First,
+automated testing already heavily reduces the number of issues that could be
+detected in the code. The deploy flow automatically blocks unlinted code, and
+tests block many code regressions from ever passing. Second, our developers test
+their code themselves and we trust that it is very unlikely that they would
+introduce some critical problem into production. The typical problems we find in
+review are sub-optimal or inconsistent code implementations, and code that
+misses some edge cases. Fixing such problems post facto does not pose any
+serious risk to the overall stability of the system, and at the same time allows
+developers to deliver their code much faster and with minimal context switching.

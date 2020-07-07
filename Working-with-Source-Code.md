@@ -1,10 +1,11 @@
-This section contains our rules for
-working with source code, which we try to follow on all our projects.
+This section contains our rules for working with source code, which we try to
+follow on all our projects.
 
-Code formatting is important. You spend far more time reading code (both your own and other people's) than you doing writing it. When the code is
-written in a good, uniform style, it's much easier to read, and more enjoyable too.
-The eyes don't have to "stumble" all over the text and the reader can quickly
-grasp the code's essence. 
+Code formatting is important. You spend far more time reading code (both your
+own and other people's) than you doing writing it. When the code is written in
+a good, uniform style, it's much easier to read, and more enjoyable too. The
+eyes don't have to "stumble" all over the text and the reader can quickly grasp
+the code's essence. 
 
 ### English Only
 
@@ -19,8 +20,8 @@ or misprints that you notice.
 Naming can be difficult. But that's the way it has to be :). Whatever you name
 (a variable, a file, a commit, a section in the documentation, or anything
 else), try to make the name as clear and easy to read as possible. All things
-being equal, concise names are better than long names, but brevity should not come
-at the expense of clarity and readability. 
+being equal, concise names are better than long names, but brevity should not
+come at the expense of clarity and readability. 
 
 Take, for example, these two commit messages:
 
@@ -32,20 +33,24 @@ the place where it was applied are immediately clear.
 ### Follow the Codestyles
 
 * Python - [PEP 8](https://www.python.org/dev/peps/pep-0008/), our maximum
-string length is 80 characters. See also [Style corrections by David
-Cramer](https://gist.github.com/dcramer/5094200). We use Flake8 and isort to
-automatically check the code file.
-* JavaScript - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). We use ESLint to check the code file.
-* HTML/CSS - [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html).
-* PHP - we don't have any projects in PHP, but we have to deal with
-  it sometimes. If you need to write in PHP, start with [PHP: The Right
-  Way](http://www.phptherightway.com).
+  string length is 80 characters. See also
+  [Style corrections by David Cramer](https://gist.github.com/dcramer/5094200).
+  We use Flake8 and isort to automatically check the code.
+* JavaScript -
+  [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). We use
+  ESLint to check the code.
+* HTML/CSS - 
+  [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html).
+* PHP - we don't have any projects in PHP, but we have to deal with it
+  sometimes. If you need to write in PHP, start with 
+  [PHP: The Right Way](http://www.phptherightway.com).
 
 ### Write a Readme
 
 A new developer who connects to your project should be able to figure out for 
-themselves what this project does in general and how to contribute. If the project 
-has a public API, describe how to use it, at least the most important parts.
+themselves what this project does in general and how to contribute. If the
+project has a public API, describe how to use it, at least the most important
+parts.
 
 ### Version Control
 
