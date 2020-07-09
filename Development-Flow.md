@@ -40,6 +40,7 @@ responsible for testing their own code. Naturally, we actively rely on automated
 testing. Recommended reading:
 - [How Google tests software](https://www.google.com/search?q=how+google+tests+software)
 - [Write tests. Not too many. Mostly integration.](https://kentcdodds.com/blog/write-tests)
+- [Unit Testing is Overrated](https://tyrrrz.me/blog/unit-testing-is-overrated) 
 
 ### GitHub
 
