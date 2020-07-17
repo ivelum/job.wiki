@@ -17,7 +17,7 @@ leads themselves and for management, by Denis Stebunov. If for any reason you'd
 like to get your feedback early, without waiting for the next scheduled date,
 just tell your lead or Denis about it. 
 
-### Key aspects
+### Key Aspects
 
 In our experience, most of the feedback we end up giving falls into the
 following categories:

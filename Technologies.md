@@ -32,12 +32,12 @@
 * Mobile Safari
 * Android Browser, supporting only >= 4.4
 
-### Data lake for data collection and analysis
+### Data Lake for Data Collection and Analysis
 
 * Data warehouses: S3 (in Apache Parquet format), Redshift
 * Data processing and analysis: AWS Kinesis Firehose, AWS Glue, AWS Athena
 
-### Mobile applications
+### Mobile Applications
 
 * Framework - React Native 
 * CI/CD - Jenkins
