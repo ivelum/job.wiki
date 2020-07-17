@@ -42,3 +42,13 @@
 * Framework - React Native 
 * CI/CD - Jenkins
 * Error Monitoring - Sentry
+
+### Not recommended
+
+These technologies are not recommended to be used in our new or existing
+projects:
+
+* Typescript
+* Styled Components. Use CSS modules instead. Unlike Styled Components, CSS
+  modules don't introduce overhead and are also compatible with CSS linters
+  and SASS.
