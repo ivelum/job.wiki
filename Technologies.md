@@ -4,13 +4,13 @@
 * Code Hosting - Github
 * CDN - MaxCDN, CloudFront 
 * Email Services - SES, MailChimp, Mandrill 
-* Monitoring - Sentry, Datadog, CloudWatch
+* Monitoring - Sentry, Datadog, New Relic, CloudWatch
 * Task management - JIRA, Trello 
 * Communication - Slack, Zoom 
 
 ### Web Projects on Python
 
-* Core technologies - Python 3.8, Django 3.0, and Celery 
+* Core technologies - Python 3.8, Django 3.1, and Celery 
 * API - GraphQL or REST
 * Favorite template engine - Jinja2
 * Storage - Postgres or MySQL (in production - RDS or Aurora), Redis (in 
