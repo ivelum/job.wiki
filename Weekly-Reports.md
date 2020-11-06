@@ -3,15 +3,14 @@ explains what does it mean in practice. We do.
 
 ### Reports on Fridays
 
-Our Minimal Bureaucracy™ works as follows: Once a week, on Friday, you need to
+Our Minimal Bureaucracy™ works like this: once a week, on Friday, you need to
 write a short report about what you did the past week. These reports are written
-by all of our employees (yes, even our managers) and are automatically published
+by all of our employees(yes, even our managers) and are automatically published
 in Slack over public channels. The reports help us track project progress and
 keep our colleagues informed.
 
-Reports are written in a free form, in English (since our main customers are
-from the USA). The main requirement is that the report is clear about what
-results have been achieved. For example:
+Reports are written in English in a free form style. The main requirement is
+that the report is clear about what results have been achieved. For example:
 
 - "worked on tests for users registration" <- not good, we can't see the result.
   It is not clear whether this work is finished or not;
