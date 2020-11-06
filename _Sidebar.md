@@ -32,7 +32,7 @@
 
 * [Meeting Guide](https://github.com/ivelum/job/wiki/Meeting-Guide)
 
-* [Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Minimal-Bureaucracy)
+* [Weekly Reports](https://github.com/ivelum/job/wiki/Minimal-Bureaucracy)
 
 ### Working at ivelum
 
