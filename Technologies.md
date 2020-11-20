@@ -28,7 +28,7 @@
 * FireFox
 * Safari
 * Edge
-* IE11+ (for IE11 and below, a warning message is displayed if an upgrade is required)
+* IE11+ (for IE11 and below, a warning message is displayed that an upgrade is recommended)
 * Mobile Safari
 * Android Browser, supporting only >= 4.4
 
