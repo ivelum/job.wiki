@@ -31,7 +31,7 @@ channels:
 
 Most of our communication at work is in writing. Of course, there are
 face-to-face and
-[Online-meetings](https://github.com/ivelum/job/wiki/Online-meetings), but the
+[Online-meetings](https://github.com/ivelum/job/wiki/Weekly-Reports), but the
 bulk of our communication happens in writing. There are a number of reasons for
 this:
 
