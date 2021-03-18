@@ -10,7 +10,7 @@ we hold in Zoom.
 Our channels also get automatic notifications from GitHub about new commits,
 from Jenkins about build results, and from monitoring services about bugs or
 problems on production servers. Additionally even our 
-[Minimal Bureaucracy™](locale/en-US/Weekly-Reports) ends up on Slack.
+[Minimal Bureaucracy™](https://github.com/ivelum/job/wiki/Weekly-Reports) ends up on Slack.
 
 ### Where to Start
 
