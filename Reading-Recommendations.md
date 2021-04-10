@@ -49,6 +49,7 @@ to recommend to others.
 ### Lifestyle
 
 * Richards J. Heuer, Jr. [Psychology of Intelligence Analysis](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/psychology-of-intelligence-analysis/art4.html)
+* Jacob Kaplan-Moss. [Embrace the Grind](https://jacobian.org/2021/apr/7/embrace-the-grind/)
 * Irwin Yalom. _Staring at the Sun. Overcoming the Terror of Death_
 * Irina Hakamada. _The Tao of Life: A Master Class from a Staunch Individualist_
 * Nicholas Nassim Taleb. _The Black Swan_
