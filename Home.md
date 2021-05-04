@@ -1,29 +1,25 @@
 ### About Us
 
-ivelum is a software company, specializing in development and support of large 
-web projects. We work on projects with our partners in the U.S. and we also 
-develop [Teamplify](https://teamplify). Some key facts:
+ivelum is a software company founded in 2003. We specialize in development and 
+support of large software projects. We work on projects with our partners in the
+U.S. and Russia, and we also develop [Teamplify](https://teamplify). Our 
+[technology stack](https://github.com/ivelum/job/wiki/Tech-Stack) is based on
+Python, JavaScript, and AWS.
 
-* Founded in 2003;
-* 27 current employees, 24 of whom are developers;
-* More than 3 million users have registered in our projects;
-* Our [technology stack](https://github.com/ivelum/job/wiki/Tech-Stack) is based
-  on Python, JavaScript, and AWS;
-* We have a distributed team. Our teammates are located in:
-    * Khabarovsk
-    * Kiev
-    * Lipetsk
-    * Moscow
-    * Naberezhnye Chelny 
-    * Novocherkassk
-    * Rostov-on-Don
-    * Saint Petersburg
-    * Tyumen
-    * Ulan-Ude
-    * V. Alexandrovka
-    * Vilnius ([office](https://github.com/ivelum/job/wiki/Offices))
-    * Voronezh ([office](https://github.com/ivelum/job/wiki/Offices))
-    * Zaporizhia
+We have a fully distributed team. Our teammates are located in:
+  * Kazan
+  * Khabarovsk
+  * Kiev
+  * Lipetsk
+  * Moscow
+  * Naberezhnye Chelny 
+  * Novocherkassk
+  * Rostov-on-Don
+  * Saint Petersburg
+  * Tyumen
+  * V. Alexandrovka
+  * Vilnius ([office](https://github.com/ivelum/job/wiki/Offices))
+  * Voronezh ([office](https://github.com/ivelum/job/wiki/Offices))
 
 We're also on [Instagram](https://www.instagram.com/ivelum_development/).
 
