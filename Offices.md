@@ -12,9 +12,9 @@ _**Address:** Vytauto g. 8, Vilnius 08118._
 ### Voronezh
 
 Our Voronezh office is located in the "Plaza" business center. It's easy to
-reach by car or public transport. The business center has guarded parking
-and a bike rack for cyclists. Our office has a kitchen where you will always
-find delicious tea and coffee, cookies, sandwiches and fresh fruit.
+reach by car or public transport. Within the business center, there's guarded
+parking and a bike rack for cyclists. Our office has a kitchen where you will
+always find delicious tea and coffee, cookies, sandwiches and fresh fruit.
 
 _**Address:** 7E Moskovsky Prospect, business center Plaza, offices 319 and 321.
 Postal code - 394026, if you want to send something by mail, please 
