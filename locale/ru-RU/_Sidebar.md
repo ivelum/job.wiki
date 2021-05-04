@@ -51,8 +51,6 @@
 
 * [Ежегодные встречи](https://github.com/ivelum/job/wiki/Ежегодные-встречи) 
 
-* [Релокация в Литву](https://github.com/ivelum/job/wiki/Релокация-в-Литву) 
-
 ### Профессиональный рост
 
 * [Постоянное обучение](https://github.com/ivelum/job/wiki/Постоянное-обучение) 
