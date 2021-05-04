@@ -2,21 +2,21 @@
 
 * Cloud Platform - AWS
 * Code Hosting - GitHub
-* CDN - CloudFront, Fastly 
-* Email Services - SES, MailChimp, Mandrill 
+* CDN - CloudFront, Fastly
+* Email Services - SES, MailChimp, Mandrill
 * Monitoring - Sentry, Datadog, New Relic, CloudWatch
-* Task management - Jira, Trello 
+* Task management - Jira, Trello
 * Communication - Slack, Zoom, Google Meet
 
 ### Web Projects on Python
 
-* Core technologies - Python 3.9, Django 3.2, Celery 
+* Core technologies - Python 3.9, Django 3.2, Celery
 * API - GraphQL or REST
 * Favorite template engine - Jinja2
-* Storage - Postgres or MySQL (in production - RDS or Aurora), Redis (in 
+* Storage - Postgres or MySQL (in production - RDS or Aurora), Redis (in
   production - ElastiCache), S3
 * Frontend - React.js, Babel (ES2019), Webpack, SASS, CSS modules
-* Testing and codestyle - py.test, Selenium + Headless Chrome, Mocha, Flake8, 
+* Testing and codestyle - py.test, Selenium + Headless Chrome, Mocha, Flake8,
   ESLint + Airbnb config
 * Deployment - Docker images based on Debian (Docker Compose for local
   environment, EKS or ECS for production), CloudFormation, GitHub Actions or
