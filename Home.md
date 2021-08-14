@@ -7,13 +7,17 @@ in the U.S. and Russia, and we also develop [Teamplify](https://teamplify). Our
 Python, JavaScript, and AWS.
 
 We have a fully distributed team. Our teammates are located in:
+  * Barnaul
   * Kazan
   * Khabarovsk
   * Kiev
+  * Kryvyi Rih
   * Lipetsk
   * Moscow
   * Naberezhnye Chelny 
   * Novocherkassk
+  * Novosibirsk
+  * Orenburg
   * Rostov-on-Don
   * Saint Petersburg
   * Tyumen
