@@ -22,6 +22,7 @@ to recommend to others.
 * Martin Kleppmann. [Designing Data-Intensive Applications](http://dataintensive.net/)
 * Andrew Ng. [Machine Learning course at Coursera](https://www.coursera.org/learn/machine-learning)
 * Kent Dodds. [Write tests. Not too many. Mostly integration](https://kentcdodds.com/blog/write-tests)
+* Alexey Golub. [Unit Testing is Overrated](https://tyrrrz.me/blog/unit-testing-is-overrated)
 
 ### Interface
 
