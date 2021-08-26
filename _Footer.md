@@ -1,1 +1,1 @@
-* [License](https://github.com/ivelum/job/wiki/License)
+[License](https://github.com/ivelum/job/wiki/License)
