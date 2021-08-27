@@ -1,6 +1,6 @@
-**Step #0:** Job application. The actual list of opened positions in our company
-always available on the [job.ivelum.com](https://job.ivelum.com) site.
-You can choose any position from the list and fill the application form.
+**Step #0:** Job application. The current list of opened positions is
+always available [on our job site, job.ivelum.com](https://job.ivelum.com).
+Just choose the position that's right for you and fill out the application.
 
 **Step #1:** Interviews. You'll need to interview with someone from the team, 
 and probably do a programming challenge at home.
