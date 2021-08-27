@@ -1,7 +1,6 @@
-**Step #0:** For the Full-stack Developer position, please 
-[apply here](https://job-python.ivelum.com). If it's about some other job, or if 
-you have any questions, please email us at 
-[job@ivelum.com](mailto:job@ivelum.com).
+**Step #0:** Job application. The actual list of opened positions in our company
+always available on the [job.ivelum.com](https://job.ivelum.com) site.
+You can choose any position from the list and fill the application form.
 
 **Step #1:** Interviews. You'll need to interview with someone from the team, 
 and probably do a programming challenge at home.
