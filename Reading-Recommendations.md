@@ -56,3 +56,4 @@ to recommend to others.
 * Nicholas Nassim Taleb. _The Black Swan_
 * [Allison Kaptur. Effective Learning Strategies for Programmers](http://akaptur.com/blog/2015/10/10/effective-learning-strategies-for-programmers/)
 * Steven Pinker. _Enlightenment Now: The Case for Reason, Science, Humanism, and Progress_
+* David Foster Wallace. [This is Water](https://fs.blog/2012/04/david-foster-wallace-this-is-water/)
