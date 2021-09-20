@@ -80,7 +80,7 @@ Our deploy scripts are carefully configured to achieve Zero Downtime deploys.
 This allows us to push code to production frequently ─ several or even dozens of
 times a day ─ and do so constantly.
 
-While well-configured layout scripts help enormoously with achieving Zero
+While well-configured layout scripts help enormously with achieving Zero
 Downtime, there are still some things that developers need to keep an eye
 on. In particular, they need to carefully consider how they approach database
 migration. Here is a recommended article about how to migrate a production
