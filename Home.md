@@ -2,7 +2,7 @@
 
 ivelum is a software company founded in 2003. We specialize in the development
 and support of large software projects. We work on projects with our partners
-in the U.S. and Russia, and we also develop [Teamplify](https://teamplify). Our
+in the U.S. and Russia, and we also develop [Teamplify](https://teamplify.com). Our
 [technology stack](https://github.com/ivelum/job/wiki/Tech-Stack) is based on
 Python, JavaScript, and AWS.
 
