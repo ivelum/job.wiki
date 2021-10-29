@@ -6,6 +6,7 @@ give our new team members an opportunity to meet their colleagues face-to-face.
 
 The last meetings were held in the following cities:
 
+* 2021 - Protaras
 * 2019 - Vilnius
 * 2018 - Kaliningrad
 * 2017 - Voronezh
