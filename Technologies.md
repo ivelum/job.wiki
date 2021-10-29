@@ -1,6 +1,6 @@
 ### Infrastructure
 
-* Cloud Platform - AWS
+* Cloud Platform - AWS, GCP, Yandex.Cloud
 * Code Hosting - GitHub
 * CDN - CloudFront, Fastly
 * Email Services - SES, MailChimp, Mandrill
@@ -10,17 +10,16 @@
 
 ### Web Projects on Python
 
-* Core technologies - Python 3.9, Django 3.2, Celery
-* API - GraphQL or REST
+* Core technologies - Python 3.10, Django 3.2, Celery
+* API - mostly GraphQL, sometimes REST
 * Favorite template engine - Jinja2
-* Storage - Postgres or MySQL (in production - RDS or Aurora), Redis (in
-  production - ElastiCache), S3
+* Storage - Postgres or MySQL, Redis, S3
 * Frontend - React.js, Babel (ES2019), Webpack, SASS, CSS modules
-* Testing and codestyle - py.test, Selenium + Headless Chrome, Mocha, Flake8,
+* Testing and codestyle - py.test, Selenium + Headless Chrome, Jest, Flake8,
   ESLint + Airbnb config
 * Deployment - Docker images based on Debian (Docker Compose for local
-  environment, EKS or ECS for production), CloudFormation, GitHub Actions or
-  Jenkins
+  environment, EKS or ECS for production), Terraform, CloudFormation, GitHub
+  Actions
 
 ### Also using
 
@@ -54,3 +53,6 @@ existing projects:
 * **Styled Components**. Use CSS modules instead. Unlike Styled Components, CSS
   modules don't introduce overhead and are also compatible with CSS linters
   and SASS.
+* **Tailwind CSS**. Basically, these are fancy inline styles, no matter what
+  framework authors say. This concept goes against the DRY principle and makes
+  the code harder to read, debug, and maintain.
