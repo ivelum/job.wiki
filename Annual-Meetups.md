@@ -11,4 +11,5 @@ The last meetings were held in the following cities:
 * 2018 - Kaliningrad
 * 2017 - Voronezh
 
-Pictures from these meetups can be found on our Instagram.
+Pictures from these meetups can be found on our
+[Instagram](https://www.instagram.com/ivelum_development/).
