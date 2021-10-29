@@ -8,6 +8,7 @@ Python, JavaScript, and AWS.
 
 We have a fully distributed team. Our teammates are located in:
   * Barnaul
+  * Chișinău
   * Kazan
   * Khabarovsk
   * Kiev
@@ -20,8 +21,8 @@ We have a fully distributed team. Our teammates are located in:
   * Orenburg
   * Rostov-on-Don
   * Saint Petersburg
+  * Sumy
   * Tyumen
-  * V. Alexandrovka
   * Vilnius ([office](https://github.com/ivelum/job/wiki/Offices))
   * Voronezh ([office](https://github.com/ivelum/job/wiki/Offices))
 
