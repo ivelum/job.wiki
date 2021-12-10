@@ -33,17 +33,20 @@ the discussion, then we use the following procedure:
    and cons, and which alternatives they considered. It must be written in a
    document that the whole team can see, leave their comments, and upvote or
    downvote the proposal;
-2. The team should be given enough time (a week minimum) to study the proposal
-   and the alternatives, ask their questions, and eventually openly vote for
-   or against the proposal;
+2. The team should be given enough time to study the proposal and the
+   alternatives, ask their questions, and eventually openly vote for or against
+   the proposal. The team should make decisions on most proposals within a week.
+   If the proposal is urgent, or vice versa, requires more time for studying, 
+   the team lead can specify an exact time frame in which the decision must be
+   made;
 3. The proposal is approved if the majority of team members vote for it. If
    the team consists of an even number of people and votes have been
    distributed equally, then the proposal is approved if the team lead votes
    for it;
 4. The team lead has a veto right for any decisions made this way. They can
    exercise this right only after all team members have been heard and voted
-   for or against the proposal, and they must be given enough time to do so
-   (a week minimum);
+   for or against the proposal, and they must be given enough time to do so,
+   as mentioned above in #2;
 5. If the team lead votes against the proposal during the discussion, it
    doesn't mean that they have already exercised their veto right. It could
    mean that they do not support the idea at the moment, but if most team
