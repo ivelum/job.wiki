@@ -18,6 +18,8 @@
 
 * [Task Definition Tips](https://github.com/ivelum/job/wiki/Task-Definition-Tips)
 
+* [Decision Making](https://github.com/ivelum/job/wiki/Decision-Making)
+
 * [Technologies](https://github.com/ivelum/job/wiki/Technologies)
 
 * [Working with Source Code](https://github.com/ivelum/job/wiki/Working-with-Source-Code)
