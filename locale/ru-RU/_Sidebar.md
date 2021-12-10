@@ -15,6 +15,8 @@
 
 * [Постановка задач](https://github.com/ivelum/job/wiki/Постановка-задач) 
 
+* [Принятие решений](https://github.com/ivelum/job/wiki/Принятие-решений) 
+
 * [Технологии](https://github.com/ivelum/job/wiki/Технологии) 
 
 * [Правила работы с исходным кодом](https://github.com/ivelum/job/wiki/Правила-работы-с-исходным-кодом) 
