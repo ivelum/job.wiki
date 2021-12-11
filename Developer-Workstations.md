@@ -1,8 +1,7 @@
 ### Computers Provided by the Company
 
-For developer workstations, we usually provide a MacBook Pro, 13" or 15". The
-typical configuration is `Core i7 / 16 / 512 SSD`. As an alternative, we can
-offer a Lenovo Thinkpad with similar specs.
+For developer workstations, we usually provide a MacBook. The typical
+configuration is `Apple M1 or Intel Core i7, with 16 GB RAM and 512 GB SSD`.
 
 We regularly update our computer inventory, which gives you the opportunity to
 buy used equipment with a transparent history, including perhaps the computer
