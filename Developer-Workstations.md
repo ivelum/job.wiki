@@ -27,9 +27,9 @@ will arrange everything.
 ### Important Addition - CO<sub>2</sub> Detector
 
 We recommend that you have a CO<sub>2</sub> detector in your workplace. Search
-the Internet and you'll can easily find many articles showing the negative
-impact of high concentrations of carbon dioxide on mental well-being and
-productivity. This is particularly a risk in winter, when windows are usually
+the internet and you can easily find many articles showing how high
+concentrations of carbon dioxide negatively impact mental well-being and
+productivity. This risk is particularly high in winter, when windows are usually
 closed. 
 
 If you decide to purchase a CO<sub>2</sub> detector (at home, in a co-work, or
