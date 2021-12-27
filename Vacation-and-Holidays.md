@@ -1,17 +1,18 @@
 ### How to Plan your Vacation
 
 1. Look at the [vacation schedule](https://ivelum.teamplify.com/calendar/), and
-   if possible, choose a time that does not overlap with the vacation of your
+   if possible, choose dates that do not overlap with the vacation of your
    teammates. This is important to ensure that the projects you are working on
    are not left unattended during your vacation;
-2. Leave of two weeks or less does not require any approval, provided that you
+2. You can take a vacation anytime after the trial period. If you need to take
+   a vacation during the trial period, please discuss it with your team lead
+   first; 
+3. Leave of two weeks or less does not require any approval, provided that you
    give at least 3 weeks notice before it begins. If your vacation does not
    meet criteria one or two, please be sure to agree on it in advance with
-   your team lead or Denis Stebunov;
-3. Please note that at least one of your vacations per year must be at least
+   your team lead;
+4. We recommend that at least one of your vacations per year should be at least
    two weeks long;
-4. Enter the dates you have chosen into your vacation schedule. Try to plan out
-   your work so that important things are not left hanging during your vacation;
 5. Prior to taking your leave, please make sure that the tasks you are working
    on are either completed or have been handed off to your teammates in advance,
    or that you have explicitly agreed to pause certain tasks with everyone whom
@@ -19,11 +20,8 @@
 
 ### How do You Know how Many Vacation Days You Have?
 
-To do this, simply subtract the number of vacation days you've taken from the
-number of vacation days you have earned. For each year, you are entitled to 28
-calendar days of paid vacation, or 2.33 days for each month. The year starts on
-the date you were hired;
-
-- You may take leave at any time after your probationary period;
-- The number of vacation days you've used is displayed on the calendar in your
-  profile in [Teamplify](https://ivelum.teamplify.com). Holidays are not counted.
+Go to [Teamplify](https://ivelum.teamplify.com), click on your profile in the
+main menu, and then on the Statuses tab. There you can see your current
+vacation balance. It is calculated automatically in accordance with your local
+labor laws, i.e. 28 calendar days per year for Russia, Moldova, and Kyrgyzstan,
+24 calendar days per year for Ukraine, etc.
