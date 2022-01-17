@@ -21,7 +21,8 @@ compensation.
    buying, upgrading, or repairing your personal computer for work (provided you
    have not been assigned a 
    [company computer](https://github.com/ivelum/job/wiki/Developer-Workstations)*),
-   as well as an additional monitor, desk, chair, sofa, or CO2 detector. Also
+   as well as an additional monitor, video-conferencing hardware (microphone, 
+   camera, headphones, accessories), desk, chair, sofa, or CO2 detector. Also
    included in this category is the mobile phone that you use to work (that is,
    you must have a mobile Internet package permanently activated on it, working
    Slack, email, etc.). This equipment will be yours from the moment you 
