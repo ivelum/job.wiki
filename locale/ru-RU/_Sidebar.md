@@ -5,8 +5,6 @@
 
 * [О компании](https://github.com/ivelum/job/wiki/Home-RU) 
 
-* [Офисы](https://github.com/ivelum/job/wiki/Офисы) 
-
 * [Фирменный стиль](https://github.com/ivelum/job/wiki/Фирменный-стиль) 
 
 ### Как мы работаем

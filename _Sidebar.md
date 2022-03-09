@@ -8,8 +8,6 @@
   
 * [About Us](https://github.com/ivelum/job/wiki/Home)
 
-* [Offices](https://github.com/ivelum/job/wiki/Offices)
-
 * [Logo and Branding](https://github.com/ivelum/job/wiki/Logo-and-Branding)
 
 ### Development Process

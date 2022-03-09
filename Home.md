@@ -1,32 +1,37 @@
 ### About Us
 
-ivelum is a software company founded in 2003. We specialize in the development
-and support of large software projects. We work on projects with our partners
-in the U.S. and Russia, and we also develop [Teamplify](https://teamplify.com). Our
-[technology stack](https://github.com/ivelum/job/wiki/Tech-Stack) is based on
-Python, JavaScript, and AWS.
+Ivelum is a distributed team of engineers headquartered in Vilnius, Lithuania.
+We've been helping start-ups and established businesses build their products
+since 2003. We also have our own projects, like
+[Teamplify](https://teamplify.com). We're working fully remotely since 2014.
 
-We have a fully distributed team. Our teammates are located in:
-  * Barnaul
-  * Chișinău
-  * Kazan
-  * Khabarovsk
-  * Kiev
-  * Kryvyi Rih
-  * Lipetsk
-  * Moscow
-  * Naberezhnye Chelny 
-  * Novocherkassk
-  * Novosibirsk
-  * Orenburg
-  * Rostov-on-Don
-  * Saint Petersburg
-  * Sumy
-  * Tyumen
-  * Vilnius ([office](https://github.com/ivelum/job/wiki/Offices))
-  * Voronezh ([office](https://github.com/ivelum/job/wiki/Offices))
+We specialize in full-stack web development. Our work builds both rapid 
+idea prototypes and complete, production-ready systems scaling to millions of
+users. We cover all angles ─ problem analysis, backend, frontend, UX, and
+operations ─ all while providing project management each step of the way.
 
-We're also on [Instagram](https://www.instagram.com/ivelum_development/).
+### Technology
+
+Python, Django, and Celery are our favorite tools for the backend. On the
+frontend, we rely on ES2019, React.js, and SASS. We choose either GraphQL or
+REST for our APIs. Most of our projects are hosted on AWS, a platform we're
+deeply familiar with. For our data manipulation tasks, Redshift, Google
+BigQuery, Spark, Pandas, and a bunch of other technologies have worked well.
+
+[Learn more about Technology...](https://github.com/ivelum/job/wiki/Technologies)
+
+```
+Move fast, and don't break things™
+```
+
+Our release cycle is fast and heavily automated. We use Docker with
+orchestration and automated infrastructure management with Terraform or
+CloudFormation. We also use automated testing, CI and CD for all of our projects
+and release to production frequently: often dozens of times per day. Datadog,
+New Relic, Sentry, and CloudWatch help us monitor the production systems'
+health.
+
+[Learn more about Development Flow...](https://github.com/ivelum/job/wiki/Development-Flow)
 
 ### What is this Wiki?
 
@@ -37,3 +42,7 @@ contents is on the right, start with any topic that interests you.
 
 If you have any questions, please feel free to email us at 
 [job@ivelum.com](mailto:job@ivelum.com).
+
+---
+
+We're also on [Instagram](https://www.instagram.com/ivelum_development/).
