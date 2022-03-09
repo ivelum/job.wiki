@@ -1,5 +1,5 @@
-| [![en-US](https://github.com/ivelum/job/raw/master/assets/flag-us.png) English](https://github.com/ivelum/job/wiki/Home) | [![en-US](https://github.com/ivelum/job/raw/master/assets/flag-ru.png) Русский](https://github.com/ivelum/job/wiki/Home-RU) |
-|--------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| [<img src="https://github.com/ivelum/job/raw/master/assets/flag-us.png" height="12" alt="English"> English](https://github.com/ivelum/job/wiki/Home) | [<img src="https://github.com/ivelum/job/raw/master/assets/flag-ru.png" height="12" alt="Русский"> Русский](https://github.com/ivelum/job/wiki/Home-RU) |
+|------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 ***
 
