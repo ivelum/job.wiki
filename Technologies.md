@@ -44,12 +44,6 @@
 We recommend against the use of the following technologies in our new or
 existing projects:
 
-* **Typescript**. We think that Typescript significantly slows down development,
-  while preventing only a small percentage of bugs in real code. Studies 
-  about this topic have demonstrated that static typing helps prevent 
-  less than 3% of bugs. However, this doesn't mean that we're strictly opposed 
-  to the idea of explicit type declaration. Sometimes it may be helpful; we
-  just don't think that it should be mandatory and enforced;
 * **Styled Components**. Use CSS modules instead. Unlike Styled Components, CSS
   modules don't introduce overhead and are also compatible with CSS linters
   and SASS.
