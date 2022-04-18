@@ -44,4 +44,5 @@ Move fast, and don't break things™
 
 ---
 
-А еще у нас есть [Instagram](https://www.instagram.com/ivelum_development/).
+А еще мы есть на [Youtube](https://www.youtube.com/channel/UChgBoJzbKwLzzaU2nMNWUDw)
+и в [Instagram](https://www.instagram.com/ivelum_development/).
