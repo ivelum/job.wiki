@@ -1,6 +1,6 @@
 ### About Us
 
-Ivelum is a distributed team of engineers headquartered in Vilnius, Lithuania.
+ivelum is a distributed team of engineers headquartered in Vilnius, Lithuania.
 We've been helping start-ups and established businesses build their products
 since 2003. We also have our own projects, like
 [Teamplify](https://teamplify.com). We're working fully remotely since 2014.
