@@ -86,7 +86,7 @@ on. In particular, they need to carefully consider how they approach database
 migration. Here is a recommended article about how to migrate a production
 database without downtime:
 
-- [How We Release So Frequently](https://sbg.technology/2016/02/02/how-we-release-so-frequently/)
+- [Migrating a production database without any downtime](https://teamplify.com/blog/zero-downtime-DB-migrations/)
 
 ### Monitoring
 
