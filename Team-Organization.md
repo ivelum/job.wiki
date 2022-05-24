@@ -8,8 +8,8 @@ size. Currently we have five teams, each with three to six developers.
 ### Changing Teams
 
 Sometimes changes happen, and we certainly try to take your wishes into account.
-If you would like to work on another team or project, please let Alexandra or
-Denis know.
+If you would like to work on another team or project, please let your team lead or
+Denis Stebunov know.
 
 ### Team lead
 
