@@ -10,7 +10,7 @@
 
 ### Web Projects on Python
 
-* Core technologies - Python 3.10, Django 3.2, Celery
+* Core technologies - Python 3.11, Django 4, Celery
 * API - mostly GraphQL, sometimes REST
 * Favorite template engine - Jinja2
 * Storage - Postgres or MySQL, Redis, S3
