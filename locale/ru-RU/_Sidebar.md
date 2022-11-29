@@ -41,7 +41,7 @@
 
 * [Структура команд](https://github.com/ivelum/job/wiki/Структура-команд) 
 
-* [Отпуск](https://github.com/ivelum/job/wiki/Отпуск) 
+* [Отпуска и праздники](https://github.com/ivelum/job/wiki/Отпуска-и-праздники) 
 
 * [Рабочий компьютер](https://github.com/ivelum/job/wiki/Рабочий-компьютер) 
 

@@ -25,3 +25,12 @@ main menu, and then on the Statuses tab. There you can see your current
 vacation balance. It is calculated automatically in accordance with your local
 labor laws, i.e. 28 calendar days per year for Russia, Moldova, and Kyrgyzstan,
 24 calendar days per year for Ukraine, etc.
+
+### National holidays
+
+We respect the official national holidays of the country of your residence.
+It also means that your holiday schedule changes if you relocate to another
+country. We want to treat all our employees fairly and respect local labor
+laws, so the conditions should be equal for locals and immigrants. Of course,
+holiday schedule change doesn't apply if you're just traveling, but if you
+moved permanently - it does.
