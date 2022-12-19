@@ -67,7 +67,7 @@ following questions:
   involves the loss or compromise of data, specify which data was lost or
   compromised. 
 
-- **How was the problem fixed**? This part describes the actions that the team
+- **How was the problem fixed?** This part describes the actions that the team
   took to solve the problem and their results.
 
 - **What caused the problem?** This is where we analyze the conditions that gave
