@@ -1,6 +1,6 @@
 ### Infrastructure
 
-* Cloud Platform - AWS, GCP, Yandex.Cloud
+* Cloud Platform - AWS, GCP
 * Code Hosting - GitHub
 * CDN - CloudFront, Fastly
 * Email Services - SES, MailChimp, Mandrill
@@ -14,7 +14,7 @@
 * API - mostly GraphQL, sometimes REST
 * Favorite template engine - Jinja2
 * Storage - Postgres or MySQL, Redis, S3
-* Frontend - React.js, Babel (ES2019), Webpack, SASS, CSS modules
+* Frontend - React.js, TypeScript, Webpack, SASS, CSS modules
 * Testing and codestyle - py.test, Selenium + Headless Chrome, Jest, Flake8,
   ESLint + Airbnb config
 * Deployment - Docker images based on Debian (Docker Compose for local
@@ -28,16 +28,6 @@
 * Data warehouses: Google BigQuery, AWS Redshift, Snowflake
 * Graph databases: Neo4j
 * Mobile apps: React Native
-
-### Supported Browsers
-
-* Chrome
-* FireFox
-* Safari
-* Edge
-* IE11+ (for IE11 and below, a warning message is displayed that an upgrade is recommended)
-* Mobile Safari
-* Android Browser, supporting only >= 4.4
 
 ### Not Recommended
 
