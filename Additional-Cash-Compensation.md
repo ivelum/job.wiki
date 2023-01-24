@@ -48,9 +48,7 @@ Stebunov.
 
 Contact Galina Nikolaevna or Olga within 90 days of purchase. You will need
 a scan or photo of the purchase receipt and a brief explanation of what the
-purchase was. If you live in Russia and are interested in participating in the
-[corporate DMS program from Allianz](https://github.com/ivelum/job/wiki/Программа-ДМС-в-России), please contact Olga
-for information about the current rates and the entry process to the program.
+purchase was.
 
 Three factors limit the amount of reimbursement you can get for a purchase: 1)
 how much you have left on the balance of your compensation budget; 2) the

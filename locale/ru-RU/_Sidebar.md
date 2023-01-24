@@ -47,8 +47,6 @@
 
 * [Пакет компенсаций](https://github.com/ivelum/job/wiki/Пакет-компенсаций) 
 
-* [Программа ДМС в России](https://github.com/ivelum/job/wiki/Программа-ДМС-в-России) 
-
 * [Ежегодные встречи](https://github.com/ivelum/job/wiki/Ежегодные-встречи) 
 
 ### Профессиональный рост
