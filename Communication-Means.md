@@ -31,7 +31,7 @@ channels:
 
 Most of our communication at work is in writing. Of course, there are
 face-to-face and
-[Online-meetings](https://github.com/ivelum/job/wiki/Weekly-Reports), but the
+[Online-meetings](/ivelum/job/wiki/Meeting-Guide), but the
 bulk of our communication happens in writing. There are a number of reasons for
 this:
 
@@ -126,7 +126,7 @@ writing. Written communication may also convey emotions poorly, which causing
 misunderstanding between people. 
 
 For such cases, we use video meetings. 
-[This link](https://github.com/ivelum/job/wiki/Online-Meetings) provides some
+[This link](/ivelum/job/wiki/Meeting-Guide) provides some
 simple recommendations on how to make this type of communication more 
 productive.
 
