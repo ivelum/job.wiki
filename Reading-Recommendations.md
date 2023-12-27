@@ -50,6 +50,7 @@ to recommend to others.
 ### Lifestyle
 
 * Richards J. Heuer, Jr. [Psychology of Intelligence Analysis](https://www.cia.gov/static/9a5f1162fd0932c29bfed1c030edf4ae/Pyschology-of-Intelligence-Analysis.pdf)
+* Neil C. C. Brown, Felienne F. J. Hermans, Lauren E. Margulieux. [10 Things Software Developers Should Learn about Learning](https://cacm.acm.org/magazines/2024/1/278891-10-things-software-developers-should-learn-about-learning/fulltext)
 * Jacob Kaplan-Moss. [Embrace the Grind](https://jacobian.org/2021/apr/7/embrace-the-grind/)
 * Irwin Yalom. _Staring at the Sun. Overcoming the Terror of Death_
 * Irina Hakamada. _The Tao of Life: A Master Class from a Staunch Individualist_
