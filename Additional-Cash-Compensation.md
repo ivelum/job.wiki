@@ -27,7 +27,14 @@ compensation.
    (that is, you must have a mobile Internet package permanently activated on it,
    working Slack, email, etc.). This equipment will be yours from the moment you 
    purchase it.
-4. Tickets for any travel - compensation up to 50%. Includes any type of
+4. Sportswear, sports shoes, and other sports equipment that you intend to use
+   regularly for sports and fitness — compensation up to 50%. "Regular use"
+   means that you have the ability and desire to use these items for their
+   intended purpose at least several months a year. Examples: running shoes,
+   bicycles, cross-country skis, home gym equipment, etc. Examples of what is
+   not considered as "regular use": alpine skis or diving equipment, if there
+   are no conditions for their use near you.
+5. Tickets for any travel - compensation up to 50%. Includes any type of
    long-distance travel (>100km in a straight line) for any purpose, including
    vacation, conference travel**, and whatever else. Only the tickets are paid
    for, and only for you personally. Combination tours that include both tickets
