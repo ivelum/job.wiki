@@ -22,6 +22,8 @@
 
 * [Working with Source Code](https://github.com/ivelum/job/wiki/Working-with-Source-Code)
 
+* [AI Usage](https://github.com/ivelum/job/wiki/AI-Usage)
+
 * [Security Requirements](https://github.com/ivelum/job/wiki/Security-Requirements)
 
 * [Incident Response Guide](https://github.com/ivelum/job/wiki/Incident-Response-Guide)
