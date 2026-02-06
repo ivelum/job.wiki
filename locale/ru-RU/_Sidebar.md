@@ -19,6 +19,8 @@
 
 * [Правила работы с исходным кодом](https://github.com/ivelum/job/wiki/Правила-работы-с-исходным-кодом) 
 
+* [Использование AI](https://github.com/ivelum/job/wiki/Использование-AI)
+
 * [Требования по защите данных](https://github.com/ivelum/job/wiki/Требования-по-защите-данных) 
 
 * [Протокол реакции на инциденты](https://github.com/ivelum/job/wiki/Протокол-реакции-на-инциденты) 
