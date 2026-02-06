@@ -13,10 +13,9 @@ operations ─ all while providing project management each step of the way.
 ### Technology
 
 Python, Django, and Celery are our favorite tools for the backend. On the
-frontend, we rely on ES2019, React.js, and SASS. We choose either GraphQL or
-REST for our APIs. Most of our projects are hosted on AWS, a platform we're
-deeply familiar with. For our data manipulation tasks, Redshift, Google
-BigQuery, Spark, Pandas, and a bunch of other technologies have worked well.
+frontend, we usually rely on React, and React Native is our go-to framework for
+mobile apps. Most of our projects are hosted on AWS, but we work with other 
+cloud providers as well.
 
 [Learn more about Technology...](https://github.com/ivelum/job/wiki/Technologies)
 
