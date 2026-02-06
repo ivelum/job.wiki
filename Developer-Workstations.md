@@ -1,7 +1,7 @@
 ### Computers Provided by the Company
 
-For developer workstations, we usually provide a MacBook. The typical
-configuration is `Apple M1 or Intel Core i7, with 16 GB RAM and 512 GB SSD`.
+For developer workstations, we typically provide a MacBook with sufficient
+performance for comfortable work on our projects.
 
 We regularly update our computer inventory, which gives you the opportunity to
 buy used equipment with a transparent history, including perhaps the computer
@@ -9,9 +9,10 @@ you've already worked on.
 
 ### BYOD
 
-You can work on your personal computer if its characteristics are at least
-comparable to the standard configuration above. If the performance is noticeably
-worse, we strongly recommend you upgrade.
+You can use your personal computer as long as its performance meets or exceeds
+`Apple M1 / 16 GB RAM / 512 GB SSD`. Any brand or model is acceptable—the
+Apple M1 is listed simply as a reference point for the minimum CPU performance
+required.
 
 If you prefer to work on your personal computer, we will reimburse you for up
 to 50% of its purchase or upgrade, see
