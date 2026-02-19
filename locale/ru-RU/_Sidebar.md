@@ -49,14 +49,10 @@
 
 * [Пакет компенсаций](https://github.com/ivelum/job/wiki/Пакет-компенсаций) 
 
-* [Ежегодные встречи](https://github.com/ivelum/job/wiki/Ежегодные-встречи) 
-
-### Профессиональный рост
-
-* [Постоянное обучение](https://github.com/ivelum/job/wiki/Постоянное-обучение) 
+* [ЦПОПИЗОЖ](https://github.com/ivelum/job/wiki/ЦПОПИЗОЖ) 
 
 * [Обратная связь для коллег](https://github.com/ivelum/job/wiki/Обратная-связь-для-коллег) 
 
-* [Обучение английскому](https://github.com/ivelum/job/wiki/Обучение-английскому) 
+* [Ежегодные встречи](https://github.com/ivelum/job/wiki/Ежегодные-встречи) 
 
 * [Что почитать](https://github.com/ivelum/job/wiki/Что-почитать) 
