@@ -33,7 +33,7 @@
 
 * [Минимум бюрократии™](https://github.com/ivelum/job/wiki/Минимум-бюрократии) 
 
-* [На "ты" или на "вы"](https://github.com/ivelum/job/wiki/На-"ты"-или-на-"вы") 
+* [На "ты" или на "вы"](https://github.com/ivelum/job/wiki/На-ты-или-на-вы) 
 
 ### Работа в ivelum
 
