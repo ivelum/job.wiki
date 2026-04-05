@@ -40,8 +40,6 @@
 
 * [Work Hours and Remote Work](https://github.com/ivelum/job/wiki/Work-hours-and-remote-work)
 
-* [Hiring Process](https://github.com/ivelum/job/wiki/Hiring-Process) 
-
 * [Team Organization](https://github.com/ivelum/job/wiki/Team-Organization)
 
 * [Vacation and Holidays](https://github.com/ivelum/job/wiki/Vacation-and-Holidays)
