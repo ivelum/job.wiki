@@ -1,15 +1,21 @@
 ### Teams
 
-ivelum works in teams, and each team usually focuses on one project (though
-many projects are related). We try to keep teams small, as both the cost of
-communication and the complexity of management grows exponentially with team
-size. Currently we have five teams, each with three to six developers.
+At ivelum, we work in teams, with each team focused on a single project or a
+group of related projects. We aim to keep teams small, ideally not more than six
+developers, as both the cost of communication and management complexity grows
+exponentially with team size.
 
 ### Changing Teams
 
 Sometimes changes happen, and we certainly try to take your wishes into account.
 If you would like to work on another team or project, please let your team lead or
 Denis Stebunov know.
+
+### Product manager
+
+Each team should clearly define who owns the product development
+strategy—whether that's the product manager, the customer representative,
+or the startup founder.
 
 ### Team lead
 
@@ -58,3 +64,10 @@ When the lead's available, no such "assistant" is typicaly needed. Indeed,
 perhaps having one would even be harmful, as it would create ambiguity about
 the proper channels of communication. There should only be one lead on a team
 at any given time: either the lead or the deputy, but never both.
+
+### Team roles that we don't have
+
+We don't have QA engineers or analysts on our teams because we don't think
+they're necessary. Learn more:
+
+- [Development flow](https://github.com/ivelum/job/wiki/Development-Flow).
